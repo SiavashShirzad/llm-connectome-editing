@@ -1,4 +1,4 @@
-# AI agents editing a biological brain wiring diagram in simulation
+# AI agents can edit a simulated biological brain connectome
 
 Code and results for the manuscript in `paper/manuscript.pdf`.
 
