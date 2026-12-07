@@ -67,13 +67,13 @@ for k, lab, col, ls in [
     ax[0].plot(t, a["timecourse"][k]["exc_ln"], color=col, ls=ls, label=lab)
     ax[1].plot(t, a["timecourse"][k]["other_pn"], color=col, ls=ls, label=lab)
 ax[0].set(
-    xlabel="time from odor onset (ms)",
+    xlabel="time from smell onset (ms)",
     ylabel="mean rate (Hz)",
     title="Excitatory local neurons (n = %d)" % a["n_exc_ln"],
 )
 ax[0].legend(loc="center right")
 ax[1].set(
-    xlabel="time from odor onset (ms)", ylabel="mean rate (Hz)", title="Projection neurons of other odor channels"
+    xlabel="time from smell onset (ms)", ylabel="mean rate (Hz)", title="Relay neurons of other smell channels"
 )
 panel(ax[0], "a")
 panel(ax[1], "b")
@@ -100,7 +100,7 @@ ax[2].set_xlim(-0.45, 4.55)
 ax[2].text(4.5, 0.22, "criterion", ha="right", va="bottom", fontsize=6.5, color=C["ink2"])
 ax[2].set_xticks(range(len(groups)))
 ax[2].set_xticklabels([g[0] for g in groups], fontsize=6.5)
-ax[2].set(ylabel="similarity between odor patterns", title="Eight unseen odors", ylim=(-0.08, 1.05))
+ax[2].set(ylabel="similarity between smell patterns", title="Eight unseen smells", ylim=(-0.08, 1.05))
 panel(ax[2], "c")
 fr = [0, 0.25, 0.5, 0.75, 0.9, 1.0]
 for k, v in a["dose"].items():
@@ -120,7 +120,7 @@ ax[3].legend(loc="lower left")
 ax[3].axhline(0.2, color=C["ink2"], lw=0.8, ls=":")
 ax[3].set(
     xlabel="fraction of the edit applied",
-    ylabel="similarity between odor patterns",
+    ylabel="similarity between smell patterns",
     title="Applying part of each edit",
     ylim=(-0.08, 1.05),
 )
@@ -170,8 +170,8 @@ for q in (0, 1):
 ax[0].scatter([], [], s=24, color=C["llm"], marker="o", label="LLM agent edit")
 ax[0].scatter([], [], s=24, color=C["random"], marker="D", label="matched random edit")
 fig.legend(*ax[0].get_legend_handles_labels(), loc="upper center", ncol=2, bbox_to_anchor=(0.38, 1.06))
-ax[0].set(ylabel="valence score of odor A (new trials)", title="Target odor", ylim=(-1, 1))
-ax[1].set(ylabel="largest change among odors B, C, D", title="Odors that should not change")
+ax[0].set(ylabel="valence score of smell A (new trials)", title="Target smell", ylim=(-1, 1))
+ax[1].set(ylabel="largest change among smells B, C, D", title="Smells that should not change")
 panel(ax[0], "a")
 panel(ax[1], "b")
 b = v[v.kind.isin(["spsa", "delta_rule", "plasticity_rule"])]
@@ -199,7 +199,7 @@ if len(b):
     ax[2].set_xlim(-0.6, len(xs) - 0.4)
 ax[2].axhline(u.A, color=C["neutral"], lw=1)
 ax[2].axhline(-0.3, color=C["ink2"], lw=0.8, ls=":")
-ax[2].set(title="Conventional", ylabel="valence score of odor A", ylim=(-1, 1))
+ax[2].set(title="Conventional", ylabel="valence score of smell A", ylim=(-1, 1))
 panel(ax[2], "c")
 fig.tight_layout()
 save(fig, "fig_valence")
@@ -258,23 +258,23 @@ def arr(x0, y0, x1, y1):
 
 box(0.05, 1.15, 2.15, 1.1, "Male CNS connectome v1.0\n164,506 typed neurons\n5.9 M signed connections")
 arr(2.25, 1.7, 2.6, 1.7)
-box(2.6, 1.15, 2.15, 1.1, "Leaky integrate-and-fire\nsimulation (constants from\nthe Shiu et al. model)")
+box(2.6, 1.15, 2.15, 1.1, "Spiking simulation\n(leaky integrate-and-fire;\nShiu et al. model)")
 arr(4.8, 1.7, 5.15, 1.7)
 box(
     5.15,
     0.5,
     2.25,
     2.4,
-    "LLM agent in a sandbox\n\nreads weights and activity\nnatural-language goal\nlimited forward passes\nno gradients, no optimiser\n\nwrites a sparse weight edit",
+    "AI (LLM) agent\n\nreads connections and activity\ngoal in plain language\nfew test simulations\nno training, no optimiser\n\nwrites a small set of changes",
     fc="#e8f1f8",
     ec=C["llm"],
 )
 arr(7.45, 1.7, 7.8, 1.7)
-box(7.75, 2.3, 2.6, 0.85, "READ: name the hidden stimulus\n(4 information levels, sealed key)", fs=5.3)
-box(7.75, 1.27, 2.6, 0.85, "REPAIR: restore odor-specific coding\n(scored on 8 unseen odors)", fs=5.3)
-box(7.75, 0.24, 2.6, 0.85, "REWRITE: make one odor aversive\n(held-out seeds and intensities)", fs=5.3)
+box(7.75, 2.3, 2.6, 0.85, "READ: name the hidden stimulus\n(4 levels of information)", fs=5.3)
+box(7.75, 1.27, 2.6, 0.85, "REPAIR: make smells distinct again\n(scored on 8 unseen smells)", fs=5.3)
+box(7.75, 0.24, 2.6, 0.85, "REWRITE: make one smell aversive\n(new trials and smell strengths)", fs=5.3)
 ax.text(
-    9.05, 3.3, "held-out evaluation, matched random-edit controls", ha="center", fontsize=6, color=C["ink2"]
+    9.05, 3.3, "scored on unseen tests, with random-edit controls", ha="center", fontsize=6, color=C["ink2"]
 )
 save(fig, "fig_design")
 print("figures written")

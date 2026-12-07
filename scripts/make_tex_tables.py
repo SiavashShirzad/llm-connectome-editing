@@ -43,7 +43,7 @@ lab = {
     "10 passes": "10",
     "50 passes": "50",
     "anonymous, 50 passes": "50, no labels",
-    "multi-intensity, 20 passes": "20, multi-intensity",
+    "multi-intensity, 20 passes": "20, three strengths per test",
 }
 for c in order:
     l = v[(v.condition == c) & (v.kind == "llm")]
@@ -53,11 +53,11 @@ for c in order:
     )
 rows.append("\\midrule")
 for k, nm in [
-    ("biology", "One-shot depression rule"),
-    ("spsa_50", "SPSA, 50 passes"),
-    ("spsa_300", "SPSA, 300 passes"),
-    ("delta_20", "Delta rule, 20 passes"),
-    ("delta_50", "Delta rule, 50 passes"),
+    ("biology", "One-step weakening rule"),
+    ("spsa_50", "SPSA optimiser, 50 tests"),
+    ("spsa_300", "SPSA optimiser, 300 tests"),
+    ("delta_20", "Delta learning rule, 20 tests"),
+    ("delta_50", "Delta learning rule, 50 tests"),
 ]:
     x = v[v.name.str.startswith(k)].iloc[0]
     rows.append(

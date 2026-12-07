@@ -145,15 +145,15 @@ draw(ax, body[net.idx("ORN_DM1")][:25], COL["orn"], lw=0.25, alpha=0.7, z=3)
 draw(ax, body[net.idx("DM1_lPN")], COL["pn"], lw=0.5, alpha=0.95, z=4)
 label(ax, 0.02, 0.14, f"{len(ln_ids)} excitatory local neurons (agent L1)", COL["ln"])
 label(ax, 0.02, 0.065, "DM1 receptor neurons (25 shown)", COL["orn"])
-label(ax, 0.02, -0.01, "DM1 projection neurons", COL["pn"])
+label(ax, 0.02, -0.01, "DM1 relay neurons", COL["pn"])
 panel(ax, "a")
-# b: rewrite — odor-A-selective Kenyon cells and the output neurons they were re-weighted onto
+# b: rewrite — smell-A-selective Kenyon cells and the output neurons they were re-weighted onto
 ax = fig.add_subplot(gs[0, 1])
 base(ax, "Rewrite: edited Kenyon cells")
 draw(ax, body[rng.choice(kc_ids, min(80, len(kc_ids)), replace=False)], COL["kc"], lw=0.2, alpha=0.5)
 draw(ax, body[net.idx(["MBON06", "MBON01", "MBON05"])], COL["avoid"], lw=0.4, alpha=0.9, z=3)
 draw(ax, body[net.idx("MBON18")], COL["approach"], lw=0.4, alpha=0.9, z=4)
-label(ax, 0.02, 0.14, f"odor-A-selective Kenyon cells (80 of {len(kc_ids)})", COL["kc"])
+label(ax, 0.02, 0.14, f"smell-A-selective Kenyon cells (80 of {len(kc_ids)})", COL["kc"])
 label(ax, 0.02, 0.065, "avoidance output neurons (MBON01/05/06)", COL["avoid"])
 label(ax, 0.02, -0.01, "approach output neuron (MBON18)", COL["approach"])
 panel(ax, "b")
@@ -198,9 +198,9 @@ for x0, nm, strat in ((0.1, "L1", "extinguish"), (5.1, "L3", "decouple")):
     s = stats[nm]
     ax.text(x0 + 2.3, 4.95, f"agent {nm}: {strat}", ha="center", fontsize=7.2, fontweight="bold")
     node(ax, x0 + 0.9, 3.9, "receptor\nneurons", COL["orn"], 1.5)
-    node(ax, x0 + 3.8, 3.9, "own-channel\nprojection neurons", COL["pn"], 2.0)
+    node(ax, x0 + 3.8, 3.9, "own-channel\nrelay neurons", COL["pn"], 2.0)
     node(ax, x0 + 0.95, 1.5, "excitatory\nlocal neurons", COL["ln"], 1.6)
-    node(ax, x0 + 3.8, 1.5, "all other\nprojection neurons", COL["pn"], 2.0)
+    node(ax, x0 + 3.8, 1.5, "all other\nrelay neurons", COL["pn"], 2.0)
     arrow(ax, (x0 + 1.65, 3.9), (x0 + 2.8, 3.9), COL["ink2"], 1.2)
     arrow(ax, (x0 + 0.9, 3.55), (x0 + 0.9, 1.85), COL["ink2"], 1.0)
     a, b, c = s["ln_pn"]
@@ -242,7 +242,6 @@ for x0, nm, strat in ((0.1, "L1", "extinguish"), (5.1, "L3", "decouple")):
         )
 ax.plot([4.05, 4.5], [4.95, 4.95], color="#D55E00", lw=1.5, ls="--")
 ax.text(4.58, 4.95, "weakened or removed", fontsize=6, va="center")
-ax.text(4.4, 2.75, "weakened or removed", fontsize=6.5, va="center")
 # d: rewrite circuit
 ax = fig.add_subplot(gs[2, :])
 ax.axis("off")
@@ -251,8 +250,8 @@ ax.set_ylim(0, 5.2)
 ax.set_title("Rewrite: what was changed")
 panel(ax, "d")
 s = stats["VR"]
-node(ax, 1.3, 2.6, "odor A\ninput", COL["orn"], 1.5)
-node(ax, 4.3, 2.6, f"{s['kcs']} odor-A-selective\nKenyon cells", COL["kc"], 2.3)
+node(ax, 1.3, 2.6, "smell A\ninput", COL["orn"], 1.5)
+node(ax, 4.3, 2.6, f"{s['kcs']} smell-A-selective\nKenyon cells", COL["kc"], 2.3)
 node(ax, 8.2, 4.0, "approach\noutput neuron", COL["approach"], 2.0)
 node(ax, 8.2, 1.2, "avoidance\noutput neurons", COL["avoid"], 2.0)
 arrow(ax, (2.05, 2.6), (3.15, 2.6), COL["ink2"], 1.2)
@@ -278,7 +277,7 @@ arrow(
     tp=(5.3, 0.9),
 )
 ax.text(
-    10.6, 2.6, "odor A:\napproach\nbecomes\navoidance", ha="center", va="center", fontsize=6.8, style="italic"
+    10.6, 2.6, "smell A:\napproach\nbecomes\navoidance", ha="center", va="center", fontsize=6.8, style="italic"
 )
 fig.savefig(f"{F}/fig_paths.png", dpi=230, bbox_inches="tight")
 fig.savefig(f"{F}/fig_paths.pdf", dpi=300, bbox_inches="tight")
