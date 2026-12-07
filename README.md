@@ -53,3 +53,7 @@ A CUDA GPU is needed (set `FLY_DEVICE`, e.g. `cuda:0`).
 - `runs/write_pilot` is an early pilot with a readout that we later corrected; it is kept for
   transparency and is not used in the paper.
 - See `CONTRIBUTORS.md` for who did what, including the use of an AI assistant.
+
+## License
+
+Code is released under the MIT License (see `LICENSE`). The connectome data are from the FlyEM male CNS project (CC-BY).
