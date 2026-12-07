@@ -1,4 +1,4 @@
-# Editing a simulated fly brain with language-model agents
+# AI agents editing a biological brain wiring diagram in simulation
 
 Code and results for the manuscript in `paper/manuscript.pdf`.
 
