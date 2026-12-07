@@ -26,7 +26,7 @@ plt.rcParams.update(
     {
         "font.size": 8,
         "pdf.fonttype": 42,
-        "font.family": "DejaVu Sans",
+        "font.family": "Liberation Sans",
         "axes.titlesize": 8.5,
         "axes.titleweight": "bold",
         "axes.titlelocation": "left",
@@ -38,7 +38,7 @@ if len(sys.argv) > 2:
 
 
 def segs(body):
-    """Line segments (child -> parent) of one skeleton in the chosen 2D projection."""
+    """Line segments (child \u2192 parent) of one skeleton in the chosen 2D projection."""
     try:
         s = np.loadtxt(f"{SWC}/{body}.swc", comments="#", ndmin=2)
     except OSError:
@@ -143,9 +143,9 @@ base(ax, "Repair: edited local neurons")
 draw(ax, body[ln_ids], COL["ln"], lw=0.12, alpha=0.35)
 draw(ax, body[net.idx("ORN_DM1")][:25], COL["orn"], lw=0.25, alpha=0.7, z=3)
 draw(ax, body[net.idx("DM1_lPN")], COL["pn"], lw=0.5, alpha=0.95, z=4)
-label(ax, 0.02, 0.12, f"{len(ln_ids)} excitatory local neurons (agent L1)", COL["ln"])
-label(ax, 0.02, 0.06, "DM1 receptor neurons (25 shown)", COL["orn"])
-label(ax, 0.02, 0.0, "DM1 projection neurons", COL["pn"])
+label(ax, 0.02, 0.14, f"{len(ln_ids)} excitatory local neurons (agent L1)", COL["ln"])
+label(ax, 0.02, 0.065, "DM1 receptor neurons (25 shown)", COL["orn"])
+label(ax, 0.02, -0.01, "DM1 projection neurons", COL["pn"])
 panel(ax, "a")
 # b: rewrite — odor-A-selective Kenyon cells and the output neurons they were re-weighted onto
 ax = fig.add_subplot(gs[0, 1])
@@ -153,9 +153,9 @@ base(ax, "Rewrite: edited Kenyon cells")
 draw(ax, body[rng.choice(kc_ids, min(80, len(kc_ids)), replace=False)], COL["kc"], lw=0.2, alpha=0.5)
 draw(ax, body[net.idx(["MBON06", "MBON01", "MBON05"])], COL["avoid"], lw=0.4, alpha=0.9, z=3)
 draw(ax, body[net.idx("MBON18")], COL["approach"], lw=0.4, alpha=0.9, z=4)
-label(ax, 0.02, 0.12, f"odor-A-selective Kenyon cells (80 of {len(kc_ids)})", COL["kc"])
-label(ax, 0.02, 0.06, "avoidance output neurons (MBON01/05/06)", COL["avoid"])
-label(ax, 0.02, 0.0, "approach output neuron (MBON18)", COL["approach"])
+label(ax, 0.02, 0.14, f"odor-A-selective Kenyon cells (80 of {len(kc_ids)})", COL["kc"])
+label(ax, 0.02, 0.065, "avoidance output neurons (MBON01/05/06)", COL["avoid"])
+label(ax, 0.02, -0.01, "approach output neuron (MBON18)", COL["approach"])
 panel(ax, "b")
 
 
@@ -212,7 +212,7 @@ for x0, nm, strat in ((0.1, "L1", "extinguish"), (5.1, "L3", "decouple")):
         cut,
         1.6,
         "--",
-        txt=f"{a:,} connections\n{b:,} -> {c:,} synapses",
+        txt=f"{a:,} connections\n{b:,} \u2192 {c:,} synapses",
         tp=(x0 + 3.8, 0.6),
     )
     arrow(ax, (x0 + 1.6, 1.85), (x0 + 3.2, 3.55), cut, 1.2, "--")
@@ -226,7 +226,7 @@ for x0, nm, strat in ((0.1, "L1", "extinguish"), (5.1, "L3", "decouple")):
             1.4,
             "--",
             rad=1.0,
-            txt=f"loop among local neurons:\n{a:,} connections, {b:,} -> {c:,} synapses",
+            txt=f"loop among local neurons:\n{a:,} connections, {b:,} \u2192 {c:,} synapses",
             tp=(x0 + 1.25, -0.35),
         )
     else:
@@ -240,7 +240,8 @@ for x0, nm, strat in ((0.1, "L1", "extinguish"), (5.1, "L3", "decouple")):
             txt="loop among local neurons:\nleft intact",
             tp=(x0 + 1.25, -0.35),
         )
-ax.plot([3.7, 4.3], [2.75, 2.75], color="#D55E00", lw=1.5, ls="--")
+ax.plot([4.05, 4.5], [4.95, 4.95], color="#D55E00", lw=1.5, ls="--")
+ax.text(4.58, 4.95, "weakened or removed", fontsize=6, va="center")
 ax.text(4.4, 2.75, "weakened or removed", fontsize=6.5, va="center")
 # d: rewrite circuit
 ax = fig.add_subplot(gs[2, :])
@@ -263,7 +264,7 @@ arrow(
     "#D55E00",
     1.5,
     "--",
-    txt=f"{a} connections removed\n({b:,} -> {c:,} synapses)",
+    txt=f"{a} connections removed\n({b:,} \u2192 {c:,} synapses)",
     tp=(5.4, 4.3),
 )
 a, b, c = s["up"]
@@ -273,12 +274,12 @@ arrow(
     (7.2, 1.3),
     COL["ln"],
     2.6,
-    txt=f"{a} connections strengthened\n({b:,} -> {c:,} synapses)",
+    txt=f"{a} connections strengthened\n({b:,} \u2192 {c:,} synapses)",
     tp=(5.3, 0.9),
 )
 ax.text(
     10.6, 2.6, "odor A:\napproach\nbecomes\navoidance", ha="center", va="center", fontsize=6.8, style="italic"
 )
-fig.savefig(f"{F}/fig5_paths.png", dpi=230, bbox_inches="tight")
-fig.savefig(f"{F}/fig5_paths.pdf", dpi=300, bbox_inches="tight")
+fig.savefig(f"{F}/fig_paths.png", dpi=230, bbox_inches="tight")
+fig.savefig(f"{F}/fig_paths.pdf", dpi=300, bbox_inches="tight")
 print("fig5 written")

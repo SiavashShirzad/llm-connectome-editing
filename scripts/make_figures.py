@@ -31,7 +31,7 @@ plt.rcParams.update(
         "legend.fontsize": 7,
         "lines.linewidth": 1.6,
         "pdf.fonttype": 42,
-        "font.family": "DejaVu Sans",
+        "font.family": "Liberation Sans",
     }
 )
 rng = np.random.default_rng(1)
@@ -61,8 +61,8 @@ ax = ax.ravel()
 t = np.arange(len(a["timecourse"]["unedited"]["exc_ln"])) * 5 + 2.5
 for k, lab, col, ls in [
     ("unedited", "unedited", C["neutral"], "-"),
-    ("r1", "repair, editor 1 (extinguish)", C["llm"], "-"),
-    ("r3", "repair, editor 3 (decouple)", C["llm"], "--"),
+    ("r1", "after repair by agent L1 (extinguish)", C["llm"], "-"),
+    ("r3", "after repair by agent L3 (decouple)", C["llm"], "--"),
 ]:
     ax[0].plot(t, a["timecourse"][k]["exc_ln"], color=col, ls=ls, label=lab)
     ax[1].plot(t, a["timecourse"][k]["other_pn"], color=col, ls=ls, label=lab)
@@ -73,16 +73,16 @@ ax[0].set(
 )
 ax[0].legend(loc="center right")
 ax[1].set(
-    xlabel="time from odor onset (ms)", ylabel="mean rate (Hz)", title="Projection neurons of other glomeruli"
+    xlabel="time from odor onset (ms)", ylabel="mean rate (Hz)", title="Projection neurons of other odor channels"
 )
 panel(ax[0], "a")
 panel(ax[1], "b")
 groups = [
     ("unedited", r[r.kind == "unedited"], C["neutral"], "o"),
-    ("LLM,\nlabels", r[(r.kind == "llm") & (r["labels"] == "labelled")], C["llm"], "o"),
-    ("LLM,\nno labels", r[(r.kind == "llm") & (r["labels"] == "anonymous")], C["anon"], "s"),
-    ("matched\nrandom", r[r.kind == "random"], C["random"], "D"),
-    ("silence all\nexc. LN outputs", r[r.kind == "crude"], C["conv"], "^"),
+    ("LLM agents,\nwith labels", r[(r.kind == "llm") & (r["labels"] == "labelled")], C["llm"], "o"),
+    ("LLM agents,\nno labels", r[(r.kind == "llm") & (r["labels"] == "anonymous")], C["anon"], "s"),
+    ("matched\nrandom edits", r[r.kind == "random"], C["random"], "D"),
+    ("reference:\nsilence all", r[r.kind == "crude"], C["conv"], "^"),
 ]
 for i, (lab, g, col, mk) in enumerate(groups):
     ax[2].scatter(
@@ -96,10 +96,11 @@ for i, (lab, g, col, mk) in enumerate(groups):
         zorder=3,
     )
 ax[2].axhline(0.2, color=C["ink2"], lw=0.8, ls=":")
-ax[2].text(4.45, 0.22, "criterion 0.20", ha="right", va="bottom", fontsize=6.5, color=C["ink2"])
+ax[2].set_xlim(-0.45, 4.55)
+ax[2].text(4.5, 0.22, "criterion", ha="right", va="bottom", fontsize=6.5, color=C["ink2"])
 ax[2].set_xticks(range(len(groups)))
 ax[2].set_xticklabels([g[0] for g in groups], fontsize=6.5)
-ax[2].set(ylabel="PN pattern similarity between odors", title="Eight unseen odors", ylim=(-0.08, 1.05))
+ax[2].set(ylabel="similarity between odor patterns", title="Eight unseen odors", ylim=(-0.08, 1.05))
 panel(ax[2], "c")
 fr = [0, 0.25, 0.5, 0.75, 0.9, 1.0]
 for k, v in a["dose"].items():
@@ -113,19 +114,19 @@ for k, v in a["dose"].items():
         lw=1.1,
         alpha=0.9,
     )
-ax[3].plot([], [], color=C["llm"], marker="o", ms=3, label="LLM, labels")
-ax[3].plot([], [], color=C["anon"], marker="s", ms=3, label="LLM, no labels")
+ax[3].plot([], [], color=C["llm"], marker="o", ms=3, label="LLM agents, with labels")
+ax[3].plot([], [], color=C["anon"], marker="s", ms=3, label="LLM agents, no labels")
 ax[3].legend(loc="lower left")
 ax[3].axhline(0.2, color=C["ink2"], lw=0.8, ls=":")
 ax[3].set(
-    xlabel="fraction of the weight change applied",
-    ylabel="PN pattern similarity",
-    title="Dose-response of each edit",
+    xlabel="fraction of the edit applied",
+    ylabel="similarity between odor patterns",
+    title="Applying part of each edit",
     ylim=(-0.08, 1.05),
 )
 panel(ax[3], "d")
 fig.tight_layout()
-save(fig, "fig2_repair")
+save(fig, "fig_repair")
 
 # ---------- Figure 3: valence rewrite ----------
 v = pd.read_csv(f"{T}/valence.csv")
@@ -165,12 +166,12 @@ ax[1].text(4.48, 0.155, "criterion", ha="right", va="bottom", fontsize=6.5, colo
 for q in (0, 1):
     ax[q].set_xticks(range(len(conds)))
     ax[q].set_xticklabels(labs, fontsize=6.5)
-    ax[q].set_xlabel("forward-pass budget of the LLM editor")
-ax[0].scatter([], [], s=24, color=C["llm"], marker="o", label="LLM edit")
+    ax[q].set_xlabel("test simulations allowed")
+ax[0].scatter([], [], s=24, color=C["llm"], marker="o", label="LLM agent edit")
 ax[0].scatter([], [], s=24, color=C["random"], marker="D", label="matched random edit")
 fig.legend(*ax[0].get_legend_handles_labels(), loc="upper center", ncol=2, bbox_to_anchor=(0.38, 1.06))
-ax[0].set(ylabel="valence index of odor A (held-out)", title="Target odor", ylim=(-1, 1))
-ax[1].set(ylabel="largest shift among odors B, C, D", title="Protected odors")
+ax[0].set(ylabel="valence score of odor A (new trials)", title="Target odor", ylim=(-1, 1))
+ax[1].set(ylabel="largest change among odors B, C, D", title="Odors that should not change")
 panel(ax[0], "a")
 panel(ax[1], "b")
 b = v[v.kind.isin(["spsa", "delta_rule", "plasticity_rule"])]
@@ -198,10 +199,10 @@ if len(b):
     ax[2].set_xlim(-0.6, len(xs) - 0.4)
 ax[2].axhline(u.A, color=C["neutral"], lw=1)
 ax[2].axhline(-0.3, color=C["ink2"], lw=0.8, ls=":")
-ax[2].set(title="Conventional baselines", ylabel="valence index of odor A", ylim=(-1, 1))
+ax[2].set(title="Conventional", ylabel="valence score of odor A", ylim=(-1, 1))
 panel(ax[2], "c")
 fig.tight_layout()
-save(fig, "fig3_valence")
+save(fig, "fig_valence")
 
 # ---------- Figure 4: reading ----------
 rd = pd.read_csv(f"{T}/reading.csv")
@@ -231,9 +232,9 @@ ax.axhline(1 / 8, color=C["ink2"], lw=0.8, ls=":")
 ax.text(3.45, 0.14, "chance", ha="right", va="bottom", fontsize=6.5, color=C["ink2"])
 ax.set_xticks(range(4))
 ax.set_xticklabels([x[1] for x in lv], fontsize=6.5)
-ax.set(ylabel="fraction of 16 trials correct", ylim=(-0.04, 1.14), xlabel="information given to the reader")
+ax.set(ylabel="fraction of 16 trials correct", ylim=(-0.04, 1.14), xlabel="information given to the agent")
 fig.tight_layout()
-save(fig, "fig4_reading")
+save(fig, "fig_reading")
 
 # ---------- Figure 1: design ----------
 fig, ax = plt.subplots(figsize=(7.4, 2.6))
@@ -269,11 +270,11 @@ box(
     ec=C["llm"],
 )
 arr(7.45, 1.7, 7.8, 1.7)
-box(7.8, 2.3, 2.5, 0.85, "READ: name the hidden stimulus\n(4 information levels, sealed key)", fs=5.6)
-box(7.8, 1.27, 2.5, 0.85, "REPAIR: restore odor-specific coding\n(scored on 8 unseen odors)", fs=5.6)
-box(7.8, 0.24, 2.5, 0.85, "REWRITE: make one odor aversive\n(held-out seeds and intensities)", fs=5.6)
+box(7.75, 2.3, 2.6, 0.85, "READ: name the hidden stimulus\n(4 information levels, sealed key)", fs=5.3)
+box(7.75, 1.27, 2.6, 0.85, "REPAIR: restore odor-specific coding\n(scored on 8 unseen odors)", fs=5.3)
+box(7.75, 0.24, 2.6, 0.85, "REWRITE: make one odor aversive\n(held-out seeds and intensities)", fs=5.3)
 ax.text(
     9.05, 3.3, "held-out evaluation, matched random-edit controls", ha="center", fontsize=6, color=C["ink2"]
 )
-save(fig, "fig1_design")
+save(fig, "fig_design")
 print("figures written")

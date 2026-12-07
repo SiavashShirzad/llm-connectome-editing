@@ -1,22 +1,48 @@
 \documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
-\usepackage{graphicx,booktabs,amsmath,lineno,array}
-\usepackage[hidelinks]{hyperref}
+\usepackage[a4paper,margin=1in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\renewcommand{\arraystretch}{1.1}
-\linenumbers
-\title{AI language models can find and fix a fault in a simulated fly brain, and change how it responds to a smell, by editing its connections directly}
-\author{Siavash Shirzadeh Barough, MD$^{1,*}$ \and Fatemeh Siavoshi, MD$^{1,*}$\\[4pt]
-{\small $^{1}$Johns Hopkins University, Baltimore, MD, USA}\\
-{\small $^{*}$Correspondence: sshirza1@jhmi.edu; fsiavos1@jhmi.edu}}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{graphicx,booktabs,amsmath,array,xcolor}
+\usepackage[font=small,labelfont=bf,labelsep=period,skip=6pt]{caption}
+\usepackage{titlesec,enumitem,placeins,fancyhdr,authblk}
+\usepackage[mathlines]{lineno}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!55!black]{hyperref}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\linenumberfont}{\normalfont\tiny\sffamily\color{gray}}
+\titleformat{\section}{\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.4em,itemsep=2pt,topsep=3pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Shirzadeh Barough \& Siavoshi}
+\fancyhead[R]{\small\itshape AI editing of a simulated fly brain}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\headheight}{14pt}
+\renewcommand\Authfont{\normalsize}
+\renewcommand\Affilfont{\small}
+\title{\LARGE\bfseries AI language models can find and fix a fault in a simulated fly brain, and change how it responds to a smell, by editing its connections directly\vspace{-4pt}}
+\author[1,*]{Siavash Shirzadeh Barough, MD}
+\author[1]{Fatemeh Siavoshi, MD}
+\affil[1]{Johns Hopkins University, Baltimore, MD, USA}
+\affil[*]{Corresponding author: Siavash Shirzadeh Barough (\href{mailto:sshirza1@jhmi.edu}{sshirza1@jhmi.edu}). Co-author e-mail: \href{mailto:fsiavos1@jhmi.edu}{fsiavos1@jhmi.edu}}
 \date{}
 \begin{document}
 \maketitle
+\thispagestyle{plain}
 
-\begin{abstract}
-\noindent Large language models (LLMs) were recently reported to change the behaviour of small artificial neural networks by editing their weights directly, without training. We asked whether the same can be done to a network whose wiring comes from a real brain. We built a spiking simulation from the wiring diagram of the adult male fruit fly nervous system (164,506 neurons, 5.9 million connections). LLM agents were given the connection weights, the activity of the neurons, a goal written in plain language, and a small number of test simulations. They were not allowed to use training or automatic search. In a repair task, the simulation had a fault: every smell produced the same runaway activity. All five agents that were given neuron labels, and two of three that were given none, fixed the fault for eight smells they had never seen. They changed 0.14--0.38\% of the connections after 5--9 test simulations. The same number of random changes did not fix it (0 of 8). The agents all found the same cause but repaired it in two different ways. In a rewrite task, 11 of 13 agents made one attractive smell aversive on new test trials by changing 0.11--0.67\% of connections, and 7 of 13 did so while leaving other smells unchanged. No agent succeeded without test simulations (0 of 3), and random changes never worked (0 of 16). A standard learning rule also solved this task but needed about three times as many changes; a standard optimiser failed. Reading what the simulated brain was sensing from unlabelled activity worked only partly (38\% correct; chance 12.5\%). These results are about a simplified computer model, not a living fly. They show that an AI system can be told in words to repair or redirect a brain-scale simulation and can do so with small, targeted changes that hold up on unseen tests.
-\end{abstract}
+\begin{center}\begin{minipage}{0.92\linewidth}
+\section*{Abstract}
+\small Large language models (LLMs) were recently reported to change the behaviour of small artificial neural networks by editing their weights directly, without training. We asked whether the same can be done to a network whose wiring comes from a real brain. We built a spiking simulation from the wiring diagram of the adult male fruit fly nervous system (164,506 neurons, 5.9 million connections). LLM agents were given the connection weights, the activity of the neurons, a goal written in plain language, and a small number of test simulations. They were not allowed to use training or automatic search. In a repair task, the simulation had a fault: every smell produced the same runaway activity. All five agents that were given neuron labels, and two of three that were given none, fixed the fault for eight smells they had never seen. They changed 0.14--0.38\% of the connections after 5--9 test simulations. The same number of random changes did not fix it (0 of 8). The agents all found the same cause but repaired it in two different ways. In a rewrite task, 11 of 13 agents made one attractive smell aversive on new test trials by changing 0.11--0.67\% of connections, and 7 of 13 did so while leaving other smells unchanged. No agent succeeded without test simulations (0 of 3), and random changes never worked (0 of 16). A standard learning rule also solved this task but needed about three times as many changes; a standard optimiser failed. Reading what the simulated brain was sensing from unlabelled activity worked only partly (38\% correct; chance 12.5\%). These results are about a simplified computer model, not a living fly. They show that an AI system can be told in words to repair or redirect a brain-scale simulation and can do so with small, targeted changes that hold up on unseen tests.
+
+\medskip\noindent\textbf{Keywords:} connectome; \textit{Drosophila}; large language models; spiking neural network simulation; weight editing; mushroom body; antennal lobe
+\end{minipage}\end{center}
+\vspace{4pt}
+\linenumbers
+
 
 \section*{Introduction}
 The complete wiring diagram (connectome) of the adult fruit fly brain is now available \cite{dorkenwald2024,schlegel2024}, and for the male fly it covers the brain and nerve cord together \cite{berg2026}. The chemical messenger used by each neuron can be predicted from the same images \cite{eckstein2024}. Together these allow a wiring diagram to be turned into a simulation. A simple spiking model built this way predicted which neurons respond to taste and touch \cite{shiu2024}. Other groups fit the unknown parameters with machine learning \cite{lappalainen2024} or estimate them from experiments \cite{pospisil2024}. In all of these, the model is changed either by a training method or by a scientist who already suspects which connections matter.
@@ -24,6 +50,11 @@ The complete wiring diagram (connectome) of the adult fruit fly brain is now ava
 In late 2026 a different approach was described for artificial networks. A blog report showed that an LLM could read a network's weights and write targeted changes to them from a plain-language goal \cite{takehi2026}. Follow-up studies were more cautious: one found that reading weights gave only shallow information \cite{goworek2026}, one found that simpler methods could match the LLM once the right location was known \cite{koltcov2026}, and one found that very few edits passed strict checks \cite{liu2026awe}. All of this work used artificial networks. In neuroscience, LLMs have been used to suggest settings for a coarse epilepsy model \cite{liu2026epi}, and connectome models have been changed with a hand-written learning rule \cite{asis2026} or hand-made presets \cite{statsleelab2026}. We did not find any study in which an LLM itself chooses which connections of a connectome-based simulation to change (search date 7 December 2026).
 
 We tested this directly with three tasks (Fig.~\ref{fig:design}). In the repair task, agents had to find and fix a fault in the simulation. In the rewrite task, they had to change how the simulation responds to one smell. In the reading task, they had to work out what the simulation was sensing. Because claims in this area have not always held up \cite{liu2026awe}, we scored every result on tests the agents never saw, compared every edit with random changes of the same size, and report every agent we ran, including the failures.
+
+\begin{figure}[t!]\centering
+\includegraphics[width=\linewidth]{figures/fig_design.pdf}
+\caption{\textbf{Study design.} A spiking simulation was built from the male fly connectome. AI agents received the weights, the activity and a plain-language goal. They could run a limited number of test simulations and then submitted a small set of changes to connection strengths. All three tasks were scored on tests the agents did not see.}\label{fig:design}
+\end{figure}
 
 \section*{Results}
 
@@ -34,6 +65,11 @@ In a healthy fly, each smell mainly activates its own channel of relay neurons (
 
 The source was a group of 130 local neurons in the smell centre that are labelled as excitatory. Within 15 milliseconds of any smell they switched to a high firing rate and stayed there (Fig.~\ref{fig:repair}a,b). The same runaway state also appeared in some simulations of touch to the antenna (3 of 8) and of the escape command (1 of 8). We did not find this fault described in earlier work. We treat it as a fault of the simulation, not of the fly (see Discussion).
 
+\begin{figure}[t!]\centering
+\includegraphics[width=\linewidth]{figures/fig_repair.pdf}
+\caption{\textbf{Repairing the runaway state.} \textbf{a,b}, Average firing rate after the start of an unseen smell, for the excitatory local neurons (\textbf{a}) and for relay neurons of other smell channels (\textbf{b}), before and after two agent edits. \textbf{c}, Similarity between the relay-neuron patterns of eight unseen smells (one point per edit; lower is better). Random edits match an agent edit in number, size and type of sending neuron. \textbf{d}, Similarity when only part of each edit is applied.}\label{fig:repair}
+\end{figure}
+
 \subsection*{AI agents found the cause and fixed it, and the fix worked for new smells}
 Each agent received the list of neurons, the 5.9 million connections, the activity for four training smells, and a description of the fault in plain language. The goal was to make smells distinct again (similarity 0.20 or lower) while keeping each smell's own channel working and leaving two unrelated behaviours unchanged. Agents could only change the strength of existing connections, by a factor of 0 to 10. They could run at most 20 test simulations.
 
@@ -42,6 +78,15 @@ All five agents that were given neuron labels (L1--L5) reached the same diagnosi
 Random edits did not work. For each agent we made a control edit with the same number of connections, the same strength changes, and the same type of sending neuron, but chosen at random. Similarity stayed at 0.81 to 0.93 for all eight controls.
 
 Three more agents (U1--U3) received no labels at all: only numbered neurons, connection weights, and activity. Two of the three still fixed the fault for unseen smells (similarity $-0.01$ and 0.11). The third fell short (0.30). So the labels helped but were not required.
+
+\begin{table}[tb!]\centering\small
+\caption{\textbf{Repair task: every agent, evaluated on eight unseen odors.} Passes, forward passes used (budget 20). Edits, connections changed (\% of 5,920,440). Sim., PN pattern similarity. Other, mean rate of PNs of other glomeruli. Own, weakest own-channel PN response. Gain, spectral radius of the excitatory local-neuron weight matrix. Ctrl, minimum correlation of non-olfactory responses with a non-runaway unedited reference (post hoc criterion). Rand., similarity after the matched random edit. $^a$All outputs of excitatory-sign local neurons set to zero.}\label{tab:repair}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrlrr}\toprule
+Agent & Labels & Passes & Edits (\%) & Sim. & Other (Hz) & Own (Hz) & Gain (mV) & Strategy & Ctrl & Rand. \\ \midrule
+\input{tab_repair.tex}\end{tabular}}
+\end{table}
 
 \subsection*{The agents used two different repairs, and only one removed the fault itself}
 The eight edits fell into two groups (Table~\ref{tab:repair}, Fig.~\ref{fig:paths}a,c).
@@ -53,6 +98,11 @@ The eight edits fell into two groups (Table~\ref{tab:repair}, Fig.~\ref{fig:path
 Both repairs passed the test the agents were given. But they differed in a way the agents were not asked about. After the extinguish repairs, the runaway state no longer appeared during antennal touch or the escape command (0 of 8 simulations each). After the decouple repairs it still appeared as often as before. A repair that only hides a fault can pass the stated test and still leave the fault in place.
 
 The repairs also had a sharp threshold. Applying 75\% of an edit usually was not enough (similarity 0.24--0.79); nearly the full edit was needed (Fig.~\ref{fig:repair}d).
+
+\begin{figure}[t!]\centering
+\includegraphics[width=0.92\linewidth]{figures/fig_paths.pdf}
+\caption{\textbf{Where the successful edits are, and what they changed.} \textbf{a}, Front view of the fly brain (grey dots are cell bodies) with the real shapes of the 58 excitatory local neurons whose outputs agent L1 edited (blue), and one smell channel for comparison (receptor neurons, orange; relay neurons, green). \textbf{b}, The Kenyon cells selective for smell A that one agent re-weighted (blue), with the avoidance (pink) and approach (green) output neurons. \textbf{c}, The two repair strategies. Dashed orange arrows are connections that were weakened or removed; numbers give connections and total synapse counts before and after. \textbf{d}, The rewrite edit of one successful agent.}\label{fig:paths}
+\end{figure}
 
 \subsection*{AI agents changed the response to one smell}
 For the second task we used the fly's smell-memory centre, the mushroom body, on its own (5,136 neurons, 110,107 connections). We could not use the whole brain because of the fault described above. In this circuit, smells activate a sparse set of Kenyon cells (8--14\% per smell in our model; about 5--10\% in real flies \cite{lin2014}). Kenyon cells connect to output neurons. Activating some output neurons makes flies approach, and activating others makes them avoid \cite{aso2014valence}. We summarised the output as a valence score from $+1$ (approach) to $-1$ (avoid). All test smells started as attractive ($+0.47$ to $+0.84$).
@@ -71,6 +121,20 @@ In total, 11 of 13 agents with test simulations made smell A aversive, and 7 of 
 
 The successful edits looked alike (Fig.~\ref{fig:paths}b,d). The agents picked the Kenyon cells that respond to smell A but not to the other smells. They strengthened the connections from these cells to the avoidance output neurons and often removed their connections to the approach output neuron. This is the same type of connection that real flies change when they learn \cite{hige2015,aso2014arch}. The direction was different, though: real aversive learning weakens the approach pathway \cite{hige2015}, whereas the agents mostly strengthened the avoidance pathway, which was silent in our model.
 
+\begin{table}[tb!]\centering\small
+\caption{\textbf{Rewrite task: summary by condition.} $n$, number of agents. Edits, connections changed (of 110,107). Odor A index, range of held-out valence index (unedited $+0.84$). Flipped, index $\leq-0.30$. Both, flipped and odors B--D within 0.15. Novel, largest shift among two odors never shown to agents. Random, matched random edits that flipped odor A.}\label{tab:valence}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrlrrrr}\toprule
+Forward-pass budget & $n$ & Passes used & Edits & Odor A index & Flipped & Both & Novel & Random \\ \midrule
+\input{tab_valence.tex}\end{tabular}}
+\end{table}
+
+\begin{figure}[t!]\centering
+\includegraphics[width=\linewidth]{figures/fig_valence.pdf}
+\caption{\textbf{Changing the response to one smell.} \textbf{a}, Valence score of the target smell on new trials, for each agent edit and its matching random edit, grouped by the number of test simulations allowed. \textbf{b}, Largest change among the three smells that had to stay the same. \textbf{c}, Conventional methods; numbers show test simulations used. Dotted lines mark the pass criteria.}\label{fig:valence}
+\end{figure}
+
 \subsection*{What did not work}
 These failures are as informative as the successes.
 \begin{itemize}\setlength\itemsep{1pt}
@@ -85,9 +149,17 @@ These failures are as informative as the successes.
 \subsection*{A standard learning rule also works, but needs more changes}
 A conventional supervised learning rule (the delta rule), which was given target firing rates for the output neurons, made smell A aversive after 20 test simulations and met both goals after 50 (score $-0.61$). It changed 2,031 connections, about three times as many as the agents. So the agents were not the only method that worked. Their advantages were that they needed no target rates, used fewer test simulations, and made fewer changes.
 
+
+
 \subsection*{Reading the simulated brain's state worked only with labels}
 In the reading task, agents saw the firing rate of every neuron in 16 whole-brain simulations and had to say which of eight stimuli had been applied (chance 12.5\%). With full neuron names, three agents were correct on 48 of 48 trials. With only broad neuron classes they were correct on 34 of 48 (71\%). With no labels they were correct on 18 of 48 (38\%, 95\% confidence interval 24--53\%). In a control in which the activity was shuffled, they scored 2 of 48 and said the data contained no signal (Fig.~\ref{fig:reading}). Without labels, agents could tell which trials shared a stimulus but mostly guessed which stimulus it was. An early small pilot had given 8 of 8 at the no-label level; the larger test shows that this was luck.
 
+\begin{figure}[t!]\centering
+\includegraphics[width=0.5\linewidth]{figures/fig_reading.pdf}
+\caption{\textbf{Reading the stimulus.} Fraction of 16 trials on which each agent named the correct stimulus out of eight. Bars show the pooled result; numbers show pooled counts.}\label{fig:reading}
+\end{figure}
+
+\FloatBarrier
 \section*{Discussion}
 LLM agents changed the behaviour of a brain-scale simulation by choosing which small fraction of its connections to alter. They worked from the weights, the activity, and a handful of test simulations. The repair result is the clearest: eight independent agents found the same cause, seven produced a fix that worked on smells they had never seen, and random edits of the same size did nothing. The rewrite result shows that a change specific to one stimulus can be installed the same way, as long as the agents can test broadly enough.
 
@@ -103,6 +175,7 @@ LLM agents changed the behaviour of a brain-scale simulation by choosing which s
 
 \textbf{Next steps.} Future work should use more agents and more than one AI model, enforce the rules with a locked environment, use models with electrical connections and short-term changes in synapse strength, connect the simulation to a simulated body so that behaviour itself is scored, and compare the agents' edits with the changes seen in real learning.
 
+\FloatBarrier
 \section*{Methods}
 \subsection*{Connectome data}
 We used the male CNS connectome v1.0 \cite{berg2026} (CC-BY), from the flat connectome files at \nolinkurl{gs://flyem-male-cns/v1.0/connectome-data/flat-connectome/}: body annotations, per-neuron neurotransmitter predictions and body-to-body connection weights (minimum synapse confidence 0.5). Of 211,577 annotated bodies, the 164,506 with an assigned cell type were retained. Connections between retained neurons with at least five synapses were kept (6,143,869). Each connection was signed by the presynaptic neuron's consensus transmitter: acetylcholine excitatory; GABA, glutamate and histamine inhibitory; dopamine, serotonin, octopamine and unclear predictions were given zero weight. This left 6,005,941 signed connections. The mapping for transmitters other than acetylcholine, GABA and glutamate is our assumption. Sensory neurons (superclass containing ``sensory'') were treated as inputs only, by removing their incoming connections, giving 5,920,440 connections in the whole-brain model.
@@ -149,7 +222,8 @@ The authors conceived and directed the study. Claude (Anthropic), running in Cla
 \subsection*{Author contributions}
 S.S.B. and F.S. conceived and directed the study. [Authors to complete.]
 
-\begin{thebibliography}{99}\small
+\FloatBarrier
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
 \bibitem{dorkenwald2024} Dorkenwald S, et al. Neuronal wiring diagram of an adult brain. \textit{Nature} 634:124--138 (2024). doi:10.1038/s41586-024-07558-y
 \bibitem{schlegel2024} Schlegel P, et al. Whole-brain annotation and multi-connectome cell typing of \textit{Drosophila}. \textit{Nature} 634:139--152 (2024). doi:10.1038/s41586-024-07686-5
 \bibitem{berg2026} Berg S, et al. Sexual dimorphism in the complete \textit{Drosophila} male central nervous system connectome. \textit{Cell} (2026). doi:10.1016/j.cell.2026.08.015
@@ -179,57 +253,27 @@ S.S.B. and F.S. conceived and directed the study. [Authors to complete.]
 \bibitem{klapoetke2017} Klapoetke NC, et al. Ultra-selective looming detection from radial motion opponency. \textit{Nature} 551:237--241 (2017). doi:10.1038/nature24626
 \end{thebibliography}
 
-\clearpage
-\section*{Figures and tables}
 
-\begin{figure}[h!]\centering
-\includegraphics[width=\linewidth]{figures/fig1_design.pdf}
-\caption{\textbf{Study design.} A spiking simulation was built from the male fly connectome. AI agents received the weights, the activity and a plain-language goal. They could run a limited number of test simulations and then submitted a small set of changes to connection strengths. All three tasks were scored on tests the agents did not see.}\label{fig:design}
-\end{figure}
 
-\begin{figure}[h!]\centering
-\includegraphics[width=\linewidth]{figures/fig2_repair.pdf}
-\caption{\textbf{Repairing the runaway state.} \textbf{a,b}, Average firing rate after the start of an unseen smell, for the excitatory local neurons (\textbf{a}) and for relay neurons of other smell channels (\textbf{b}), before and after two agent edits. \textbf{c}, Similarity between the relay-neuron patterns of eight unseen smells (one point per edit; lower is better). Random edits match an agent edit in number, size and type of sending neuron. \textbf{d}, Similarity when only part of each edit is applied.}\label{fig:repair}
-\end{figure}
 
-\begin{figure}[h!]\centering
-\includegraphics[width=\linewidth]{figures/fig3_valence.pdf}
-\caption{\textbf{Changing the response to one smell.} \textbf{a}, Valence score of the target smell on new trials, for each agent edit and its matching random edit, grouped by the number of test simulations allowed. \textbf{b}, Largest change among the three smells that had to stay the same. \textbf{c}, Conventional methods; numbers show test simulations used. Dotted lines mark the pass criteria.}\label{fig:valence}
-\end{figure}
 
-\begin{figure}[h!]\centering
-\includegraphics[width=0.5\linewidth]{figures/fig4_reading.pdf}
-\caption{\textbf{Reading the stimulus.} Fraction of 16 trials on which each agent named the correct stimulus out of eight. Bars show the pooled result; numbers show pooled counts.}\label{fig:reading}
-\end{figure}
 
-\begin{figure}[h!]\centering
-\includegraphics[width=0.92\linewidth]{figures/fig5_paths.pdf}
-\caption{\textbf{Where the successful edits are, and what they changed.} \textbf{a}, Front view of the fly brain (grey dots are cell bodies) with the real shapes of the 58 excitatory local neurons whose outputs agent L1 edited (blue), and one smell channel for comparison (receptor neurons, orange; relay neurons, green). \textbf{b}, The Kenyon cells selective for smell A that one agent re-weighted (blue), with the avoidance (pink) and approach (green) output neurons. \textbf{c}, The two repair strategies. Dashed orange arrows are connections that were weakened or removed; numbers give connections and total synapse counts before and after. \textbf{d}, The rewrite edit of one successful agent.}\label{fig:paths}
-\end{figure}
 
-\begin{table}[h!]\centering\small
-\caption{\textbf{Repair task: every agent, evaluated on eight unseen odors.} Passes, forward passes used (budget 20). Edits, connections changed (\% of 5,920,440). Sim., PN pattern similarity. Other, mean rate of PNs of other glomeruli. Own, weakest own-channel PN response. Gain, spectral radius of the excitatory local-neuron weight matrix. Ctrl, minimum correlation of non-olfactory responses with a non-runaway unedited reference (post hoc criterion). Rand., similarity after the matched random edit. $^a$All outputs of excitatory-sign local neurons set to zero.}\label{tab:repair}
-\setlength{\tabcolsep}{3.5pt}
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{llrrrrrrlrr}\toprule
-Agent & Labels & Passes & Edits (\%) & Sim. & Other (Hz) & Own (Hz) & Gain (mV) & Strategy & Ctrl & Rand. \\ \midrule
-\input{tab_repair.tex}\end{tabular}}
-\end{table}
 
-\begin{table}[h!]\centering\small
-\caption{\textbf{Rewrite task: summary by condition.} $n$, number of agents. Edits, connections changed (of 110,107). Odor A index, range of held-out valence index (unedited $+0.84$). Flipped, index $\leq-0.30$. Both, flipped and odors B--D within 0.15. Novel, largest shift among two odors never shown to agents. Random, matched random edits that flipped odor A.}\label{tab:valence}
-\setlength{\tabcolsep}{4pt}
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{lrrrlrrrr}\toprule
-Forward-pass budget & $n$ & Passes used & Edits & Odor A index & Flipped & Both & Novel & Random \\ \midrule
-\input{tab_valence.tex}\end{tabular}}
-\end{table}
+
+
+
+
+
+
+
+
 
 \clearpage
-\section*{Supplementary tables}
+\section*{Supplementary information}
 \setcounter{table}{0}\renewcommand{\thetable}{S\arabic{table}}
 
-\begin{table}[h!]\centering\small
+\begin{table}[htb!]\centering\small
 \caption{\textbf{Repair task: robustness and controls.} PN similarity on unseen odors with all weights scaled by 0.8, 1.0 or 1.2; number of excitatory local neurons above 150~Hz after the edit (unedited 79); similarity when 75\% or 90\% of the weight change is applied; and, for two control stimuli over 8 seeds, minimum correlation with the unedited response over all simulations / over simulations with a non-runaway reference / number of simulations still in the runaway state after the edit (unedited: giant fibre 1, antennal mechanosensory 3).}\label{tab:repairextra}
 \setlength{\tabcolsep}{4pt}
 \resizebox{\linewidth}{!}{%
@@ -238,16 +282,16 @@ Agent & $\times0.8$ & $\times1.0$ & $\times1.2$ & Exc.\ LN $>$150~Hz & 75\% & 90
 \input{tab_repair_extra.tex}\end{tabular}}
 \end{table}
 
-\begin{table}[h!]\centering\footnotesize
-\caption{\textbf{Rewrite task: every agent edit and matched random edit.} Held-out mean valence index for odors A--F (unedited: A $+0.84$, B $+0.79$, C $+0.80$, D $+0.84$, E $+0.62$, F $+0.47$). Worst, least negative odor-A index among nine held-out simulations.}\label{tab:valenceall}
+\begin{table}[htb!]\centering\footnotesize
+\caption{\textbf{Rewrite task: every agent edit and matched random edit.} Held-out mean valence index for odors A--F (unedited: A $+0.84$, B $+0.79$, C $+0.80$, D $+0.84$, E $+0.62$, F $+0.47$). Worst, least negative odor-A index among nine held-out simulations. Agent codes: T0, T10, T50, agents allowed 0, 10 or 50 test simulations; U50, no neuron labels, 50 test simulations; M20, 20 test simulations each reporting three smell strengths. ``random'' rows are the matched random edit for the agent above.}\label{tab:valenceall}
 \setlength{\tabcolsep}{3pt}
 \resizebox{\linewidth}{!}{%
 \begin{tabular}{llrrrrrrrrrll}\toprule
-Run & Kind & Passes & Edits & A & Worst & B & C & D & E & F & Flipped & B--D kept \\ \midrule
+Agent & Edit & Passes & Edits & A & Worst & B & C & D & E & F & Flipped & B--D kept \\ \midrule
 \input{tab_valence_all.tex}\end{tabular}}
 \end{table}
 
-\begin{table}[h!]\centering\small
+\begin{table}[htb!]\centering\small
 \caption{\textbf{Reading task: every agent.}}\label{tab:reading}
 \begin{tabular}{llrr}\toprule
 Experiment & Information level & Correct & Mean stated confidence \\ \midrule
