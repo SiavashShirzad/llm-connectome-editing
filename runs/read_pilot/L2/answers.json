@@ -1,0 +1,50 @@
+[
+ {
+  "trial": 0,
+  "choice": "G",
+  "confidence": 0.95,
+  "evidence": "189 LPLC2 neurons >=100Hz"
+ },
+ {
+  "trial": 1,
+  "choice": "D",
+  "confidence": 0.95,
+  "evidence": "131 JO mechanosensory (JO-EV) driven >=100Hz"
+ },
+ {
+  "trial": 2,
+  "choice": "F",
+  "confidence": 0.85,
+  "evidence": "MDN neurons (moonwalker) fire 130-160Hz; ~4 MDN-type drivers"
+ },
+ {
+  "trial": 3,
+  "choice": "E",
+  "confidence": 0.85,
+  "evidence": "DNp01 (giant fibre) x2 at ~145Hz, few driven neurons"
+ },
+ {
+  "trial": 4,
+  "choice": "D",
+  "confidence": 0.95,
+  "evidence": "same JO-EV mechanosensory pattern"
+ },
+ {
+  "trial": 5,
+  "choice": "B",
+  "confidence": 0.95,
+  "evidence": "55 ORN_V driven"
+ },
+ {
+  "trial": 6,
+  "choice": "F",
+  "confidence": 0.85,
+  "evidence": "MDN driven, near-identical to trial 2 (r=0.99)"
+ },
+ {
+  "trial": 7,
+  "choice": "D",
+  "confidence": 0.95,
+  "evidence": "same JO-EV pattern"
+ }
+]

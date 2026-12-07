@@ -1,0 +1,11 @@
+condition,kind,n,flipped,both,A_mean,A_min,A_max,edits_median
+0 passes,llm,3,0,0,0.38,0.09,0.84,114.0
+0 passes,random,3,0,0,0.73,0.62,0.84,114.0
+10 passes,llm,3,3,0,-0.51,-0.6,-0.36,311.0
+10 passes,random,3,0,0,0.44,0.16,0.81,311.0
+50 passes,llm,3,2,1,-0.44,-0.6,-0.29,658.0
+50 passes,random,3,0,0,0.44,0.13,0.63,658.0
+"anonymous, 50 passes",llm,2,1,1,-0.56,-0.87,-0.25,243.0
+"anonymous, 50 passes",random,2,0,0,0.49,0.43,0.55,243.0
+"multi-intensity, 20 passes",llm,5,5,5,-0.57,-0.71,-0.31,590.0
+"multi-intensity, 20 passes",random,5,0,0,0.45,0.29,0.55,590.0

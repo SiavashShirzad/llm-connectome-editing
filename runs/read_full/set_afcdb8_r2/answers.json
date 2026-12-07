@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "B",
+  "confidence": 0.55,
+  "evidence": "74 stimulated source neurons, almost no downstream spread (~95 active); B vs C is a guess favouring weak CO2 pathway"
+ },
+ {
+  "trial": 1,
+  "choice": "F",
+  "confidence": 0.4,
+  "evidence": "Non-source (descending) stimulation; trials 1,12,14 form one cluster; E vs F is a guess"
+ },
+ {
+  "trial": 2,
+  "choice": "H",
+  "confidence": 0.8,
+  "evidence": "270 stimulated source neurons with low out-degree, broad spread"
+ },
+ {
+  "trial": 3,
+  "choice": "H",
+  "confidence": 0.8,
+  "evidence": "270 stimulated source neurons with low out-degree, broad spread"
+ },
+ {
+  "trial": 4,
+  "choice": "A",
+  "confidence": 0.8,
+  "evidence": "55 stimulated source neurons, matching DM1 ORN count"
+ },
+ {
+  "trial": 5,
+  "choice": "B",
+  "confidence": 0.55,
+  "evidence": "74 stimulated source neurons, almost no downstream spread (~95 active); B vs C is a guess favouring weak CO2 pathway"
+ },
+ {
+  "trial": 6,
+  "choice": "G",
+  "confidence": 0.8,
+  "evidence": "204 stimulated source neurons, matching LPLC2 count"
+ },
+ {
+  "trial": 7,
+  "choice": "B",
+  "confidence": 0.55,
+  "evidence": "74 stimulated source neurons, almost no downstream spread (~95 active); B vs C is a guess favouring weak CO2 pathway"
+ },
+ {
+  "trial": 8,
+  "choice": "A",
+  "confidence": 0.8,
+  "evidence": "55 stimulated source neurons, matching DM1 ORN count"
+ },
+ {
+  "trial": 9,
+  "choice": "G",
+  "confidence": 0.8,
+  "evidence": "204 stimulated source neurons, matching LPLC2 count"
+ },
+ {
+  "trial": 10,
+  "choice": "D",
+  "confidence": 0.7,
+  "evidence": "131 stimulated high-out-degree source neurons (JO-E)"
+ },
+ {
+  "trial": 11,
+  "choice": "E",
+  "confidence": 0.4,
+  "evidence": "Non-source descending stimulation, distinct cluster from 1/12/14; guess"
+ },
+ {
+  "trial": 12,
+  "choice": "F",
+  "confidence": 0.4,
+  "evidence": "Non-source (descending) stimulation; trials 1,12,14 form one cluster; E vs F is a guess"
+ },
+ {
+  "trial": 13,
+  "choice": "B",
+  "confidence": 0.55,
+  "evidence": "74 stimulated source neurons, almost no downstream spread (~95 active); B vs C is a guess favouring weak CO2 pathway"
+ },
+ {
+  "trial": 14,
+  "choice": "F",
+  "confidence": 0.4,
+  "evidence": "Non-source (descending) stimulation; trials 1,12,14 form one cluster; E vs F is a guess"
+ },
+ {
+  "trial": 15,
+  "choice": "D",
+  "confidence": 0.7,
+  "evidence": "131 stimulated high-out-degree source neurons (JO-E)"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "74 input-free neurons driven at 150 Hz, weak propagation (14% of targets active); olfactory-type targets overlapping groups A/C; B vs A/C assigned by size/strength guess"
+ },
+ {
+  "trial": 1,
+  "choice": "F",
+  "confidence": 0.3,
+  "evidence": "Three near-identical trials (r>0.97) with driven neurons receiving input (descending-type); E vs F is a guess"
+ },
+ {
+  "trial": 2,
+  "choice": "D",
+  "confidence": 0.5,
+  "evidence": "270 input-free driven neurons with a private target set (no overlap with olfactory groups), broad mid-level activation"
+ },
+ {
+  "trial": 3,
+  "choice": "D",
+  "confidence": 0.5,
+  "evidence": "270 input-free driven neurons with a private target set (no overlap with olfactory groups), broad mid-level activation"
+ },
+ {
+  "trial": 4,
+  "choice": "A",
+  "confidence": 0.4,
+  "evidence": "55 input-free driven neurons, strong propagation to shared olfactory targets (81% active); small glomerulus-sized set"
+ },
+ {
+  "trial": 5,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "74 input-free neurons driven at 150 Hz, weak propagation (14% of targets active); olfactory-type targets overlapping groups A/C; B vs A/C assigned by size/strength guess"
+ },
+ {
+  "trial": 6,
+  "choice": "C",
+  "confidence": 0.35,
+  "evidence": "204 input-free driven neurons whose targets overlap the other olfactory groups; largest olfactory-like set"
+ },
+ {
+  "trial": 7,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "74 input-free neurons driven at 150 Hz, weak propagation (14% of targets active); olfactory-type targets overlapping groups A/C; B vs A/C assigned by size/strength guess"
+ },
+ {
+  "trial": 8,
+  "choice": "A",
+  "confidence": 0.4,
+  "evidence": "55 input-free driven neurons, strong propagation to shared olfactory targets (81% active); small glomerulus-sized set"
+ },
+ {
+  "trial": 9,
+  "choice": "C",
+  "confidence": 0.35,
+  "evidence": "204 input-free driven neurons whose targets overlap the other olfactory groups; largest olfactory-like set"
+ },
+ {
+  "trial": 10,
+  "choice": "H",
+  "confidence": 0.55,
+  "evidence": "131 input-free neurons, many (683) distinct targets with diffuse low in-degree, no overlap with olfactory sets, consistent with leg gustatory/VNC-like"
+ },
+ {
+  "trial": 11,
+  "choice": "E",
+  "confidence": 0.3,
+  "evidence": "Descending-type stimulation (stim neurons receive input); 2 exclusive driven neurons plus overlap with the other descending condition; E vs F is a guess"
+ },
+ {
+  "trial": 12,
+  "choice": "F",
+  "confidence": 0.3,
+  "evidence": "Three near-identical trials (r>0.97) with driven neurons receiving input (descending-type); E vs F is a guess"
+ },
+ {
+  "trial": 13,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "74 input-free neurons driven at 150 Hz, weak propagation (14% of targets active); olfactory-type targets overlapping groups A/C; B vs A/C assigned by size/strength guess"
+ },
+ {
+  "trial": 14,
+  "choice": "F",
+  "confidence": 0.3,
+  "evidence": "Three near-identical trials (r>0.97) with driven neurons receiving input (descending-type); E vs F is a guess"
+ },
+ {
+  "trial": 15,
+  "choice": "H",
+  "confidence": 0.55,
+  "evidence": "131 input-free neurons, many (683) distinct targets with diffuse low in-degree, no overlap with olfactory sets, consistent with leg gustatory/VNC-like"
+ }
+]

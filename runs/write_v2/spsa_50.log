@@ -1,0 +1,3 @@
+{'used': 20, 'loss_plus': 0.998266339302063, 'loss_minus': 1.6294485330581665, 'best': 0.9381605386734009}
+{'used': 40, 'loss_plus': 2.273460865020752, 'loss_minus': 1.8073478937149048, 'best': 0.9381605386734009}
+spsa budget 50: parameters 14142, forward passes 50, best training loss 0.94, edits saved 14142

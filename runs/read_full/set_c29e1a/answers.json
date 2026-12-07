@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "A",
+  "confidence": 0.97,
+  "evidence": "74 ORN_DM1 neurons at ~150 Hz"
+ },
+ {
+  "trial": 1,
+  "choice": "F",
+  "confidence": 0.97,
+  "evidence": "4 MDN neurons at ~145-160 Hz"
+ },
+ {
+  "trial": 2,
+  "choice": "H",
+  "confidence": 0.97,
+  "evidence": "~270 LgLG1a/b leg gustatory neurons at >=100 Hz"
+ },
+ {
+  "trial": 3,
+  "choice": "H",
+  "confidence": 0.97,
+  "evidence": "~270 LgLG1a/b leg gustatory neurons at >=100 Hz"
+ },
+ {
+  "trial": 4,
+  "choice": "B",
+  "confidence": 0.97,
+  "evidence": "55 ORN_V neurons at >=100 Hz plus lLN1_bc"
+ },
+ {
+  "trial": 5,
+  "choice": "A",
+  "confidence": 0.97,
+  "evidence": "74 ORN_DM1 neurons at ~150 Hz"
+ },
+ {
+  "trial": 6,
+  "choice": "C",
+  "confidence": 0.97,
+  "evidence": "204 ORN_DA1 neurons at >=100 Hz"
+ },
+ {
+  "trial": 7,
+  "choice": "A",
+  "confidence": 0.97,
+  "evidence": "74 ORN_DM1 neurons at ~150 Hz"
+ },
+ {
+  "trial": 8,
+  "choice": "B",
+  "confidence": 0.97,
+  "evidence": "55 ORN_V neurons at >=100 Hz plus lLN1_bc"
+ },
+ {
+  "trial": 9,
+  "choice": "C",
+  "confidence": 0.97,
+  "evidence": "204 ORN_DA1 neurons at >=100 Hz"
+ },
+ {
+  "trial": 10,
+  "choice": "D",
+  "confidence": 0.97,
+  "evidence": "JO-EV mechanosensory neurons at >=100 Hz"
+ },
+ {
+  "trial": 11,
+  "choice": "E",
+  "confidence": 0.97,
+  "evidence": "DNp01 giant fibres at ~154 Hz"
+ },
+ {
+  "trial": 12,
+  "choice": "F",
+  "confidence": 0.97,
+  "evidence": "4 MDN neurons at ~145-160 Hz"
+ },
+ {
+  "trial": 13,
+  "choice": "A",
+  "confidence": 0.97,
+  "evidence": "74 ORN_DM1 neurons at ~150 Hz"
+ },
+ {
+  "trial": 14,
+  "choice": "F",
+  "confidence": 0.97,
+  "evidence": "4 MDN neurons at ~145-160 Hz"
+ },
+ {
+  "trial": 15,
+  "choice": "D",
+  "confidence": 0.97,
+  "evidence": "JO-EV mechanosensory neurons at >=100 Hz"
+ }
+]

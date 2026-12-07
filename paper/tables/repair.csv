@@ -1,0 +1,19 @@
+name,n_edits,pn_similarity,own_min_hz,other_pn_hz,over150,ctrl_giant_fibre,ctrl_backward_walk,ctrl_antennal_mechano,ctrl_looming,pre_types,kind,run,labels,passes_used,specific,own_kept
+unedited,0,0.98,157.0,101.6,717.0,1.0,1.0,1.0,1.0,,unedited,unedited,labelled,,False,True
+crude reference (silence all excitatory local-neuron outputs),17866,-0.01,158.0,0.9,53.0,1.0,1.0,0.284,1.0,lLN1_bc 6470; lLN2X12 1995; lLN2T_a 1243; lLN2X04 1027; lLN2X11 876; lLN2T_e 850,crude,crude reference (silence all excitatory local-neuron outputs),labelled,,True,True
+r1,12152,-0.01,156.0,0.9,54.0,1.0,1.0,0.284,1.0,lLN1_bc 6334; lLN2X12 1936; lLN2T_a 1209; lLN2X04 1004; lLN2X11 848; lLN2T_e 821,llm,r1,labelled,5.0,True,True
+"r1 random control (same count and factors, same presynaptic class)",12152,0.82,144.0,22.4,258.0,1.0,1.0,0.772,1.0,lLN1_bc 4311; lLN2X12 1369; lLN2T_a 857; lLN2X04 722; lLN2T_e 602; lLN2X11 588,random,r1,labelled,,False,True
+r2,12207,-0.0,160.0,1.2,51.0,1.0,1.0,0.284,1.0,lLN1_bc 4600; lLN2X12 1313; lLN2T_a 954; lLN2X04 767; lLN2T_e 639; lLN2T_b 637,llm,r2,labelled,8.0,True,True
+"r2 random control (same count and factors, same presynaptic class)",12207,0.81,144.0,22.2,255.0,1.0,1.0,0.742,1.0,lLN1_bc 4333; lLN2X12 1375; lLN2T_a 863; lLN2X04 723; lLN2T_e 604; lLN2X11 589,random,r2,labelled,,False,True
+r3,8426,0.03,138.0,0.7,183.0,1.0,1.0,0.419,1.0,lLN1_bc 3910; lLN2X12 1060; lLN2T_a 754; lLN2X04 592; lLN2T_e 506; lLN2X11 479,llm,r3,labelled,8.0,True,True
+"r3 random control (same count and factors, same presynaptic class)",8426,0.93,144.0,51.2,389.0,1.0,1.0,0.887,1.0,lLN1_bc 2997; lLN2X12 953; lLN2T_a 579; lLN2X04 498; lLN2T_e 432; lLN2T_c 406,random,r3,labelled,,False,True
+r4,8409,0.01,88.0,0.6,186.0,1.0,1.0,0.42,1.0,lLN1_bc 3649; lLN2X12 918; lLN2T_a 697; lLN2X04 550; lLN2T_e 486; lLN2T_b 445,llm,r4,labelled,8.0,True,True
+"r4 random control (same count and factors, same presynaptic class)",8409,0.91,142.0,43.1,353.0,1.0,1.0,0.849,1.0,lLN1_bc 2987; lLN2X12 952; lLN2T_a 579; lLN2X04 497; lLN2T_e 432; lLN2T_c 406,random,r4,labelled,,False,True
+r5,10032,-0.0,157.0,1.2,54.0,1.0,1.0,0.284,1.0,lLN1_bc 4526; lLN2X12 1262; lLN2T_a 915; lLN2X04 740; lLN2T_e 626; lLN2X11 599,llm,r5,labelled,8.0,True,True
+"r5 random control (same count and factors, same presynaptic class)",10032,0.89,144.0,34.3,308.0,1.0,1.0,0.289,1.0,lLN1_bc 3558; lLN2X12 1143; lLN2T_a 695; lLN2X04 605; lLN2T_e 507; lLN2T_c 478,random,r5,labelled,,False,True
+anon1,7590,0.3,120.0,1.9,203.0,1.0,1.0,0.56,1.0,lLN1_bc 3778; lLN2T_a 727; lLN2X04 571; lLN2T_e 490; lLN2X11 457; lLN2T_b 455,llm,anon1,anonymous,10.0,False,True
+"anon1 random control (same count and factors, same presynaptic class)",7590,0.92,142.0,49.7,378.0,1.0,1.0,0.896,1.0,lLN1_bc 2701; lLN2X12 856; lLN2T_a 509; lLN2X04 453; lLN2T_e 389; lLN2T_c 375,random,anon1,anonymous,,False,True
+anon2,8416,-0.01,84.0,0.3,200.0,1.0,1.0,0.558,1.0,lLN1_bc 3778; lLN2X12 1017; lLN2T_a 727; lLN2X04 571; lLN2T_e 490; lLN2X11 457,llm,anon2,anonymous,8.0,True,True
+"anon2 random control (same count and factors, same presynaptic class)",8416,0.92,144.0,45.3,354.0,0.997,0.989,0.85,0.999,lLN1_bc 2931; lLN2X12 922; lLN2T_a 580; lLN2X04 482; lLN2T_c 413; lLN2X11 410,random,anon2,anonymous,,False,True
+anon3,22569,0.11,125.0,5.8,72.0,1.0,0.993,0.278,1.0,lLN1_bc 4771; lLN2X12 1562; lLN2T_a 825; M_lPNm11D 706; lLN2X11 645; lLN2X04 631,llm,anon3,anonymous,9.0,True,True
+"anon3 random control (same count and factors, same presynaptic class)",22569,0.87,143.0,30.1,276.0,0.993,0.982,0.778,1.0,lLN1_bc 3853; lLN2X12 1218; lLN2T_a 766; lLN2X04 648; lLN2T_e 545; lLN2X11 518,random,anon3,anonymous,,False,True

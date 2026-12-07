@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "H",
+  "confidence": 0.5,
+  "evidence": "74 stimulated sources, weak downstream spread (~93 active neurons); leg-gustatory-like"
+ },
+ {
+  "trial": 1,
+  "choice": "E",
+  "confidence": 0.35,
+  "evidence": "no sensory sources active; ~30 descending neurons high; trials 1/12/14 near-identical (E vs F is a guess)"
+ },
+ {
+  "trial": 2,
+  "choice": "C",
+  "confidence": 0.4,
+  "evidence": "270 stimulated sensory neurons converging on ~160 targets; large olfactory glomerulus (DA1 guess)"
+ },
+ {
+  "trial": 3,
+  "choice": "C",
+  "confidence": 0.4,
+  "evidence": "270 stimulated sensory neurons converging on ~160 targets; large olfactory glomerulus (DA1 guess)"
+ },
+ {
+  "trial": 4,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "55 stimulated sensory neurons strongly driving ~60 targets; small glomerulus (V guess vs DM1)"
+ },
+ {
+  "trial": 5,
+  "choice": "H",
+  "confidence": 0.5,
+  "evidence": "74 stimulated sources, weak downstream spread (~93 active neurons); leg-gustatory-like"
+ },
+ {
+  "trial": 6,
+  "choice": "G",
+  "confidence": 0.6,
+  "evidence": "204 stimulated sources onto ~84 targets, converging visual projection pattern"
+ },
+ {
+  "trial": 7,
+  "choice": "H",
+  "confidence": 0.5,
+  "evidence": "74 stimulated sources, weak downstream spread (~93 active neurons); leg-gustatory-like"
+ },
+ {
+  "trial": 8,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "55 stimulated sensory neurons strongly driving ~60 targets; small glomerulus (V guess vs DM1)"
+ },
+ {
+  "trial": 9,
+  "choice": "G",
+  "confidence": 0.6,
+  "evidence": "204 stimulated sources onto ~84 targets, converging visual projection pattern"
+ },
+ {
+  "trial": 10,
+  "choice": "D",
+  "confidence": 0.55,
+  "evidence": "131 stimulated sources diverging to ~680 targets, mechanosensory-like"
+ },
+ {
+  "trial": 11,
+  "choice": "F",
+  "confidence": 0.3,
+  "evidence": "no sensory sources; descending-type response differing from 1/12/14 (E vs F is a guess)"
+ },
+ {
+  "trial": 12,
+  "choice": "E",
+  "confidence": 0.35,
+  "evidence": "no sensory sources active; ~30 descending neurons high; trials 1/12/14 near-identical (E vs F is a guess)"
+ },
+ {
+  "trial": 13,
+  "choice": "H",
+  "confidence": 0.5,
+  "evidence": "74 stimulated sources, weak downstream spread (~93 active neurons); leg-gustatory-like"
+ },
+ {
+  "trial": 14,
+  "choice": "E",
+  "confidence": 0.35,
+  "evidence": "no sensory sources active; ~30 descending neurons high; trials 1/12/14 near-identical (E vs F is a guess)"
+ },
+ {
+  "trial": 15,
+  "choice": "D",
+  "confidence": 0.55,
+  "evidence": "131 stimulated sources diverging to ~680 targets, mechanosensory-like"
+ }
+]

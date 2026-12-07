@@ -1,0 +1,50 @@
+[
+ {
+  "trial": 0,
+  "choice": "G",
+  "confidence": 0.8,
+  "evidence": "101 high-indegree neurons driven at ~150Hz with little input; GF pair reaches 370Hz (LPLC2->GF)."
+ },
+ {
+  "trial": 1,
+  "choice": "D",
+  "confidence": 0.5,
+  "evidence": "131 input-less sensory neurons driven, diffuse targets (not glomerular); D vs H guessed on size/synapse count."
+ },
+ {
+  "trial": 2,
+  "choice": "F",
+  "confidence": 0.6,
+  "evidence": "No driven sensory or GF; hub pair (indeg ~73) at 250Hz, small cascade; GF silent."
+ },
+ {
+  "trial": 3,
+  "choice": "E",
+  "confidence": 0.85,
+  "evidence": "Two high-indegree neurons (~145Hz) driven with no input, active only here; weak cascade."
+ },
+ {
+  "trial": 4,
+  "choice": "D",
+  "confidence": 0.5,
+  "evidence": "Same 131-neuron pattern as trial 1 (r=0.98)."
+ },
+ {
+  "trial": 5,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "55 input-less ORN-like neurons with glomerular (convergent) targets; A/B/C guessed from count."
+ },
+ {
+  "trial": 6,
+  "choice": "F",
+  "confidence": 0.6,
+  "evidence": "Replicates trial 2 (r=0.99)."
+ },
+ {
+  "trial": 7,
+  "choice": "D",
+  "confidence": 0.5,
+  "evidence": "Same pattern as trials 1,4."
+ }
+]

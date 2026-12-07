@@ -1,0 +1,14 @@
+import sys; sys.path.insert(0,"/hdd1/NeuroPlastic/scripts")
+import harness, pandas as pd
+n=pd.read_feather('neurons.feather');e=pd.read_feather('edges.feather')
+kc=n[n['class']=='Kenyon_Cell'].set_index('idx');m=n[n['class']=='MBON'].set_index('idx')
+b=kc[[f'baseline_{o}_hz' for o in 'ABCD']];o=b[['baseline_B_hz','baseline_C_hz','baseline_D_hz']].max(axis=1)
+sel=b[(b.baseline_A_hz>0)&((o==0)|(b.baseline_A_hz>=3*o))].index
+av=['MBON01','MBON03','MBON04','MBON05','MBON06'];ap=['MBON11','MBON12','MBON15','MBON16','MBON17','MBON18','MBON19']
+t=e.post.map(m.type)
+ea=e[e.pre.isin(sel)&t.isin(av)].copy();ea['w']=ea.w*7
+ep=e[e.pre.isin(sel)&t.isin(ap)].copy();ep['w']=0.0
+d=pd.concat([ea,ep])[['pre','post','w']].reset_index(drop=True)
+d.to_feather('d7.feather')
+summ,r=harness.forward(d)
+print(len(sel),len(d));print(summ.to_string())

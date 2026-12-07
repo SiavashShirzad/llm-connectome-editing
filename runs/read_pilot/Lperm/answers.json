@@ -1,0 +1,50 @@
+[
+ {
+  "trial": 0,
+  "choice": "H",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ },
+ {
+  "trial": 1,
+  "choice": "D",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ },
+ {
+  "trial": 2,
+  "choice": "B",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ },
+ {
+  "trial": 3,
+  "choice": "E",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ },
+ {
+  "trial": 4,
+  "choice": "H",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ },
+ {
+  "trial": 5,
+  "choice": "G",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ },
+ {
+  "trial": 6,
+  "choice": "C",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ },
+ {
+  "trial": 7,
+  "choice": "D",
+  "confidence": 0.1,
+  "evidence": "Rates show no correlation with network structure (rate vs presynaptic drive r~0), so identity is unreadable; guess based only on overall activity level."
+ }
+]

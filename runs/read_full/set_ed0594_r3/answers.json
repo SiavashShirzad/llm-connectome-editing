@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "A",
+  "confidence": 0.35,
+  "evidence": "74 cholinergic cb_sensory neurons at ~150 Hz, little downstream spread (guess among ORN glomeruli by count)"
+ },
+ {
+  "trial": 1,
+  "choice": "F",
+  "confidence": 0.5,
+  "evidence": "two descending neurons ~145-175 Hz with cb_intrinsic inputs, widespread VNC output (moonwalker-like)"
+ },
+ {
+  "trial": 2,
+  "choice": "H",
+  "confidence": 0.85,
+  "evidence": "270 vnc_sensory neurons driven at ~150 Hz"
+ },
+ {
+  "trial": 3,
+  "choice": "H",
+  "confidence": 0.85,
+  "evidence": "270 vnc_sensory neurons driven at ~150 Hz"
+ },
+ {
+  "trial": 4,
+  "choice": "B",
+  "confidence": 0.3,
+  "evidence": "55 cb_sensory neurons driven at ~150 Hz, strong PN/cb_intrinsic response (guess among ORN glomeruli)"
+ },
+ {
+  "trial": 5,
+  "choice": "A",
+  "confidence": 0.35,
+  "evidence": "74 cholinergic cb_sensory neurons at ~150 Hz, little downstream spread (guess among ORN glomeruli by count)"
+ },
+ {
+  "trial": 6,
+  "choice": "D",
+  "confidence": 0.6,
+  "evidence": "204 cb_sensory driven (JO-sized population) with ascending/VNC spread"
+ },
+ {
+  "trial": 7,
+  "choice": "A",
+  "confidence": 0.35,
+  "evidence": "74 cholinergic cb_sensory neurons at ~150 Hz, little downstream spread (guess among ORN glomeruli by count)"
+ },
+ {
+  "trial": 8,
+  "choice": "B",
+  "confidence": 0.3,
+  "evidence": "55 cb_sensory neurons driven at ~150 Hz, strong PN/cb_intrinsic response (guess among ORN glomeruli)"
+ },
+ {
+  "trial": 9,
+  "choice": "D",
+  "confidence": 0.6,
+  "evidence": "204 cb_sensory driven (JO-sized population) with ascending/VNC spread"
+ },
+ {
+  "trial": 10,
+  "choice": "C",
+  "confidence": 0.3,
+  "evidence": "131 cb_sensory driven at ~150 Hz with broad descending/ol_intrinsic spread (guess among ORN glomeruli)"
+ },
+ {
+  "trial": 11,
+  "choice": "E",
+  "confidence": 0.6,
+  "evidence": "two descending neurons fire ~155 Hz, receive heavy visual_projection input (giant fibre)"
+ },
+ {
+  "trial": 12,
+  "choice": "F",
+  "confidence": 0.5,
+  "evidence": "two descending neurons ~145-175 Hz with cb_intrinsic inputs, widespread VNC output (moonwalker-like)"
+ },
+ {
+  "trial": 13,
+  "choice": "A",
+  "confidence": 0.35,
+  "evidence": "74 cholinergic cb_sensory neurons at ~150 Hz, little downstream spread (guess among ORN glomeruli by count)"
+ },
+ {
+  "trial": 14,
+  "choice": "F",
+  "confidence": 0.5,
+  "evidence": "two descending neurons ~145-175 Hz with cb_intrinsic inputs, widespread VNC output (moonwalker-like)"
+ },
+ {
+  "trial": 15,
+  "choice": "C",
+  "confidence": 0.3,
+  "evidence": "131 cb_sensory driven at ~150 Hz with broad descending/ol_intrinsic spread (guess among ORN glomeruli)"
+ }
+]

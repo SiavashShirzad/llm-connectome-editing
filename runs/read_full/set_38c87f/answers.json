@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "E",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 1,
+  "choice": "G",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 2,
+  "choice": "A",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 3,
+  "choice": "A",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 4,
+  "choice": "C",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 5,
+  "choice": "E",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 6,
+  "choice": "D",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 7,
+  "choice": "F",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 8,
+  "choice": "H",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 9,
+  "choice": "D",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 10,
+  "choice": "B",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 11,
+  "choice": "H",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 12,
+  "choice": "G",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 13,
+  "choice": "F",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 14,
+  "choice": "H",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ },
+ {
+  "trial": 15,
+  "choice": "B",
+  "confidence": 0.06,
+  "evidence": "No neuron-level structure found; guess from total network activity regime only (silent ~95 active / ~4-4.7k / ~5-6k active)."
+ }
+]

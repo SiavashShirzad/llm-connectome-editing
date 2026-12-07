@@ -1,0 +1,13 @@
+data/
+__pycache__/
+*.pyc
+# large inputs that the make_* scripts recreate
+runs/**/edges.feather
+runs/**/neurons.feather
+runs/**/*.npy
+runs/**/*.npz
+runs/**/*.pkl
+# latex build files
+paper/*.log
+paper/*.aux
+paper/*.out

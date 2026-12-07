@@ -1,0 +1,17 @@
+experiment,level,reader,correct,n,mean_conf
+read_pilot,L2,L2,8,8,0.9124999999999999
+read_pilot,L1,L1,7,8,0.6312500000000001
+read_pilot,L0,L0,8,8,0.5875
+read_pilot,Lperm,Lperm,3,8,0.1
+read_full,L2,set_c29e1a,16,16,0.97
+read_full,L2,set_c29e1a_r2,16,16,0.928125
+read_full,L2,set_c29e1a_r3,16,16,0.940625
+read_full,L1,set_ed0594,16,16,0.590625
+read_full,L1,set_ed0594_r2,6,16,0.46249999999999997
+read_full,L1,set_ed0594_r3,12,16,0.475
+read_full,L0,set_afcdb8,4,16,0.446875
+read_full,L0,set_afcdb8_r2,8,16,0.625
+read_full,L0,set_afcdb8_r3,6,16,0.38749999999999996
+read_full,Lperm,set_38c87f,0,16,0.06
+read_full,Lperm,set_38c87f_r2,2,16,0.16562499999999997
+read_full,Lperm,set_38c87f_r3,0,16,0.309375

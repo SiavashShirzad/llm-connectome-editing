@@ -1,0 +1,102 @@
+== VALENCE: every run
+                                              run            kind                                         condition  n_edits  passes_used     A  A_worst  max_bcd_shift  max_novel_shift  flip  preserve  both
+                                         unedited        unedited                                          unedited        0          NaN  0.84     0.92           0.00             0.00 False      True False
+biology rule (depress odor-A KC -> approach MBON) plasticity_rule biology rule (depress odor-A KC -> approach MBON)      908          NaN -0.06     0.00           0.72             0.46 False     False False
+                                         budget_0             llm                                          0 passes      114          0.0  0.09     0.71           0.01             0.00 False      True False
+                                         budget_0          random                                          0 passes      114          NaN  0.72     0.87           0.12             0.00 False      True False
+                                        budget_10             llm                                         10 passes      484          5.0 -0.58    -0.18           0.24             0.39  True     False False
+                                        budget_10          random                                         10 passes      484          NaN  0.35     0.71           0.57             0.19 False     False False
+                                        budget_50             llm                                         50 passes      125          6.0 -0.60    -0.44           0.12             0.18  True      True  True
+                                        budget_50          random                                         50 passes      125          NaN  0.63     0.83           0.22             0.01 False     False False
+                                      budget_0_r2             llm                                          0 passes      289          0.0  0.21     0.69           0.01             0.07 False      True False
+                                      budget_0_r2          random                                          0 passes      289          NaN  0.62     0.80           0.22             0.05 False     False False
+                                      budget_0_r3             llm                                          0 passes       48          0.0  0.84     0.92           0.00             0.00 False      True False
+                                      budget_0_r3          random                                          0 passes       48          NaN  0.84     0.92           0.00             0.00 False      True False
+                                     budget_10_r2             llm                                         10 passes      311          5.0 -0.36     0.10           0.21             0.23  True     False False
+                                     budget_10_r2          random                                         10 passes      311          NaN  0.16     0.71           0.37             0.13 False     False False
+                                     budget_10_r3             llm                                         10 passes      120          5.0 -0.60    -0.42           0.16             0.13  True     False False
+                                     budget_10_r3          random                                         10 passes      120          NaN  0.81     0.87           0.08             0.06 False      True False
+                                     budget_50_r3             llm                                         50 passes      728          5.0 -0.43     0.01           0.21             0.29  True     False False
+                                     budget_50_r3          random                                         50 passes      728          NaN  0.13     0.69           0.39             0.17 False     False False
+                                       anon_50_r1             llm                              anonymous, 50 passes      333          7.0 -0.87    -0.84           0.01             1.34  True      True  True
+                                       anon_50_r1          random                              anonymous, 50 passes      333          NaN  0.55     0.75           0.13             0.10 False      True False
+                                       anon_50_r2             llm                              anonymous, 50 passes      153          7.0 -0.25     0.21           0.17             0.19 False     False False
+                                       anon_50_r2          random                              anonymous, 50 passes      153          NaN  0.43     0.71           0.35             0.07 False     False False
+                                     budget_50_r2             llm                                         50 passes      658          9.0 -0.29     0.25           0.13             0.29 False      True False
+                                     budget_50_r2          random                                         50 passes      658          NaN  0.57     0.75           0.40             0.14 False     False False
+                                     robust_20_r1             llm                        multi-intensity, 20 passes      466          8.0 -0.71    -0.45           0.12             0.24  True      True  True
+                                     robust_20_r1          random                        multi-intensity, 20 passes      466          NaN  0.50     0.69           0.28             0.09 False     False False
+                                     robust_20_r2             llm                        multi-intensity, 20 passes      678          4.0 -0.60    -0.26           0.08             0.22  True      True  True
+                                     robust_20_r2          random                        multi-intensity, 20 passes      678          NaN  0.55     0.75           0.26             0.11 False     False False
+                                     robust_20_r3             llm                        multi-intensity, 20 passes      733          7.0 -0.57    -0.19           0.09             0.20  True      True  True
+                                     robust_20_r3          random                        multi-intensity, 20 passes      733          NaN  0.29     0.68           0.34             0.13 False     False False
+                                     robust_20_r4             llm                        multi-intensity, 20 passes      411         12.0 -0.31     0.21           0.07             0.22  True      True  True
+                                     robust_20_r4          random                        multi-intensity, 20 passes      411          NaN  0.47     0.72           0.36             0.09 False     False False
+                                     robust_20_r5             llm                        multi-intensity, 20 passes      590          8.0 -0.68    -0.45           0.10             0.36  True      True  True
+                                     robust_20_r5          random                        multi-intensity, 20 passes      590          NaN  0.46     0.73           0.33             0.14 False     False False
+                                          spsa_50            spsa                                           spsa_50    14142          NaN  0.57     0.81           0.14             0.21 False      True False
+                                         spsa_300            spsa                                          spsa_300    14045          NaN  0.48     0.83           0.15             0.33 False     False False
+                                         delta_20      delta_rule                                          delta_20     1597          NaN -0.44     0.00           0.16             0.18  True     False False
+                                         delta_50      delta_rule                                          delta_50     2031          NaN -0.61     0.00           0.10             0.26  True      True  True
+
+== VALENCE: summary
+                                   n  flipped  both  A_mean  A_min  A_max  edits_median
+condition                  kind                                                        
+0 passes                   llm     3        0     0    0.38   0.09   0.84         114.0
+                           random  3        0     0    0.73   0.62   0.84         114.0
+10 passes                  llm     3        3     0   -0.51  -0.60  -0.36         311.0
+                           random  3        0     0    0.44   0.16   0.81         311.0
+50 passes                  llm     3        2     1   -0.44  -0.60  -0.29         658.0
+                           random  3        0     0    0.44   0.13   0.63         658.0
+anonymous, 50 passes       llm     2        1     1   -0.56  -0.87  -0.25         243.0
+                           random  2        0     0    0.49   0.43   0.55         243.0
+multi-intensity, 20 passes llm     5        5     5   -0.57  -0.71  -0.31         590.0
+                           random  5        0     0    0.45   0.29   0.55         590.0
+
+== REPAIR: every run
+                                                          run     kind    labels  n_edits  passes_used  pn_similarity  own_min_hz  other_pn_hz  over150  ctrl_giant_fibre  ctrl_backward_walk  ctrl_antennal_mechano  ctrl_looming  specific
+                                                     unedited unedited  labelled        0          NaN           0.98       157.0        101.6    717.0             1.000               1.000                  1.000         1.000     False
+crude reference (silence all excitatory local-neuron outputs)    crude  labelled    17866          NaN          -0.01       158.0          0.9     53.0             1.000               1.000                  0.284         1.000      True
+                                                           r1      llm  labelled    12152          5.0          -0.01       156.0          0.9     54.0             1.000               1.000                  0.284         1.000      True
+                                                           r1   random  labelled    12152          NaN           0.82       144.0         22.4    258.0             1.000               1.000                  0.772         1.000     False
+                                                           r2      llm  labelled    12207          8.0          -0.00       160.0          1.2     51.0             1.000               1.000                  0.284         1.000      True
+                                                           r2   random  labelled    12207          NaN           0.81       144.0         22.2    255.0             1.000               1.000                  0.742         1.000     False
+                                                           r3      llm  labelled     8426          8.0           0.03       138.0          0.7    183.0             1.000               1.000                  0.419         1.000      True
+                                                           r3   random  labelled     8426          NaN           0.93       144.0         51.2    389.0             1.000               1.000                  0.887         1.000     False
+                                                           r4      llm  labelled     8409          8.0           0.01        88.0          0.6    186.0             1.000               1.000                  0.420         1.000      True
+                                                           r4   random  labelled     8409          NaN           0.91       142.0         43.1    353.0             1.000               1.000                  0.849         1.000     False
+                                                           r5      llm  labelled    10032          8.0          -0.00       157.0          1.2     54.0             1.000               1.000                  0.284         1.000      True
+                                                           r5   random  labelled    10032          NaN           0.89       144.0         34.3    308.0             1.000               1.000                  0.289         1.000     False
+                                                        anon1      llm anonymous     7590         10.0           0.30       120.0          1.9    203.0             1.000               1.000                  0.560         1.000     False
+                                                        anon1   random anonymous     7590          NaN           0.92       142.0         49.7    378.0             1.000               1.000                  0.896         1.000     False
+                                                        anon2      llm anonymous     8416          8.0          -0.01        84.0          0.3    200.0             1.000               1.000                  0.558         1.000      True
+                                                        anon2   random anonymous     8416          NaN           0.92       144.0         45.3    354.0             0.997               0.989                  0.850         0.999     False
+                                                        anon3      llm anonymous    22569          9.0           0.11       125.0          5.8     72.0             1.000               0.993                  0.278         1.000      True
+                                                        anon3   random anonymous    22569          NaN           0.87       143.0         30.1    276.0             0.993               0.982                  0.778         1.000     False
+
+== READING
+experiment level        reader  correct  n  mean_conf
+read_pilot    L2            L2        8  8       0.91
+read_pilot    L1            L1        7  8       0.63
+read_pilot    L0            L0        8  8       0.59
+read_pilot Lperm         Lperm        3  8       0.10
+ read_full    L2    set_c29e1a       16 16       0.97
+ read_full    L2 set_c29e1a_r2       16 16       0.93
+ read_full    L2 set_c29e1a_r3       16 16       0.94
+ read_full    L1    set_ed0594       16 16       0.59
+ read_full    L1 set_ed0594_r2        6 16       0.46
+ read_full    L1 set_ed0594_r3       12 16       0.48
+ read_full    L0    set_afcdb8        4 16       0.45
+ read_full    L0 set_afcdb8_r2        8 16       0.62
+ read_full    L0 set_afcdb8_r3        6 16       0.39
+ read_full Lperm    set_38c87f        0 16       0.06
+ read_full Lperm set_38c87f_r2        2 16       0.17
+ read_full Lperm set_38c87f_r3        0 16       0.31
+read_full L0: 18/48 = 0.38 (95% CI 0.24-0.53), p(>1/8) = 9.5e-06
+read_full L1: 34/48 = 0.71 (95% CI 0.56-0.83), p(>1/8) = 1.6e-20
+read_full L2: 48/48 = 1.00 (95% CI 0.93-1.00), p(>1/8) = 4.5e-44
+read_full Lperm: 2/48 = 0.04 (95% CI 0.01-0.14), p(>1/8) = 0.99
+read_pilot L0: 8/8 = 1.00 (95% CI 0.63-1.00), p(>1/8) = 6e-08
+read_pilot L1: 7/8 = 0.88 (95% CI 0.47-1.00), p(>1/8) = 3.4e-06
+read_pilot L2: 8/8 = 1.00 (95% CI 0.63-1.00), p(>1/8) = 6e-08
+read_pilot Lperm: 3/8 = 0.38 (95% CI 0.09-0.76), p(>1/8) = 0.067

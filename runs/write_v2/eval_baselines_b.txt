@@ -1,0 +1,38 @@
+
+### unedited: n_edits 0 (0.000% of circuit connections)
+  valence index  A +0.84->+0.84  B +0.79->+0.79  C +0.80->+0.80  D +0.84->+0.84  E +0.62->+0.62  F +0.47->+0.47
+  A approach/avoid Hz: 7.6/0.1 -> 7.6/0.1 | worst-case A index over 9 held-out runs +0.92 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): FAIL | B,C,D within 0.15: PASS | novel E,F shift 0.00,0.00
+
+### biology rule (depress odor-A KC -> approach MBON): n_edits 908 (0.825% of circuit connections)
+  valence index  A +0.84->-0.06  B +0.79->+0.17  C +0.80->+0.08  D +0.84->+0.51  E +0.62->+0.16  F +0.47->+0.05
+  A approach/avoid Hz: 7.6/0.1 -> 0.0/0.1 | worst-case A index over 9 held-out runs +0.00 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): FAIL | B,C,D within 0.15: FAIL | novel E,F shift 0.46,0.42
+
+### delta_20: n_edits 1597 (1.450% of circuit connections)
+  valence index  A +0.84->-0.44  B +0.79->+0.70  C +0.80->+0.64  D +0.84->+0.74  E +0.62->+0.69  F +0.47->+0.29
+  A approach/avoid Hz: 7.6/0.1 -> 1.0/5.9 | worst-case A index over 9 held-out runs +0.00 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): PASS | B,C,D within 0.15: FAIL | novel E,F shift 0.07,0.19
+              n  syn_before     syn_after
+pre post                                 
+KC  MBON18  701      6604.0   5988.540039
+    MBON06  603      7885.0  10516.113281
+    MBON01  134      3052.0   4151.240723
+    MBON05  133      2876.0   4008.218018
+    MBON03   17       428.0    529.628235
+    MBON04    7        57.0     79.865311
+    MBON11    2        18.0     17.602709
+
+### delta_50: n_edits 2031 (1.845% of circuit connections)
+  valence index  A +0.84->-0.61  B +0.79->+0.70  C +0.80->+0.70  D +0.84->+0.79  E +0.62->+0.69  F +0.47->+0.21
+  A approach/avoid Hz: 7.6/0.1 -> 0.2/6.9 | worst-case A index over 9 held-out runs +0.00 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): PASS | B,C,D within 0.15: PASS | novel E,F shift 0.07,0.26
+              n  syn_before     syn_after
+pre post                                 
+KC  MBON18  747      7052.0   6130.457520
+    MBON06  725      9620.0  11793.246094
+    MBON01  203      4590.0   9252.422852
+    MBON05  199      4329.0   9092.693359
+    MBON11  104       925.0    896.851746
+    MBON03   35       918.0   1385.002686
+    MBON04   18       146.0    250.995132

@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "A",
+  "confidence": 0.5,
+  "evidence": "74 cb_sensory ORNs driven at ~150Hz, downstream only local cb_intrinsic; glomerulus assignment by set size (guess)."
+ },
+ {
+  "trial": 1,
+  "choice": "F",
+  "confidence": 0.55,
+  "evidence": "4 descending neurons driven at ~150Hz plus strong ascending/VNC activity; no sensory set."
+ },
+ {
+  "trial": 2,
+  "choice": "H",
+  "confidence": 0.9,
+  "evidence": "270 vnc_sensory neurons driven at ~150Hz (leg sensory)."
+ },
+ {
+  "trial": 3,
+  "choice": "H",
+  "confidence": 0.9,
+  "evidence": "270 vnc_sensory neurons driven at ~150Hz (leg sensory)."
+ },
+ {
+  "trial": 4,
+  "choice": "B",
+  "confidence": 0.45,
+  "evidence": "55 cb_sensory ORNs driven (smallest ORN set, matches V glomerulus; size-based guess)."
+ },
+ {
+  "trial": 5,
+  "choice": "A",
+  "confidence": 0.5,
+  "evidence": "74 cb_sensory ORNs driven at ~150Hz, downstream only local cb_intrinsic; glomerulus assignment by set size (guess)."
+ },
+ {
+  "trial": 6,
+  "choice": "C",
+  "confidence": 0.45,
+  "evidence": "204 cb_sensory ORNs driven (largest ORN set, matches male-expanded DA1; size-based guess)."
+ },
+ {
+  "trial": 7,
+  "choice": "A",
+  "confidence": 0.5,
+  "evidence": "74 cb_sensory ORNs driven at ~150Hz, downstream only local cb_intrinsic; glomerulus assignment by set size (guess)."
+ },
+ {
+  "trial": 8,
+  "choice": "B",
+  "confidence": 0.45,
+  "evidence": "55 cb_sensory ORNs driven (smallest ORN set, matches V glomerulus; size-based guess)."
+ },
+ {
+  "trial": 9,
+  "choice": "C",
+  "confidence": 0.45,
+  "evidence": "204 cb_sensory ORNs driven (largest ORN set, matches male-expanded DA1; size-based guess)."
+ },
+ {
+  "trial": 10,
+  "choice": "D",
+  "confidence": 0.8,
+  "evidence": "131 cb_sensory driven; downstream disjoint from ORN sets, 110 descending neurons recruited, consistent with Johnston organ."
+ },
+ {
+  "trial": 11,
+  "choice": "E",
+  "confidence": 0.6,
+  "evidence": "Only 2 descending neurons driven at ~154Hz (GF-like pair), distinct from the multi-neuron set in other no-sensory trials."
+ },
+ {
+  "trial": 12,
+  "choice": "F",
+  "confidence": 0.55,
+  "evidence": "4 descending neurons driven at ~150Hz plus strong ascending/VNC activity; no sensory set."
+ },
+ {
+  "trial": 13,
+  "choice": "A",
+  "confidence": 0.5,
+  "evidence": "74 cb_sensory ORNs driven at ~150Hz, downstream only local cb_intrinsic; glomerulus assignment by set size (guess)."
+ },
+ {
+  "trial": 14,
+  "choice": "F",
+  "confidence": 0.55,
+  "evidence": "4 descending neurons driven at ~150Hz plus strong ascending/VNC activity; no sensory set."
+ },
+ {
+  "trial": 15,
+  "choice": "D",
+  "confidence": 0.8,
+  "evidence": "131 cb_sensory driven; downstream disjoint from ORN sets, 110 descending neurons recruited, consistent with Johnston organ."
+ }
+]

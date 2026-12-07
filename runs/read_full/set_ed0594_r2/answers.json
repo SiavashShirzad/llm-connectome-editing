@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "C",
+  "confidence": 0.3,
+  "evidence": "Same 82-neuron set, 74 cb_sensory at ~150 Hz, little downstream spread; olfactory ORN group; A/B/C identity a guess (larger set taken as DA1)."
+ },
+ {
+  "trial": 1,
+  "choice": "F",
+  "confidence": 0.35,
+  "evidence": "Descending-neuron-driven VNC response with broad spread (3 near-identical trials); E vs F is a coin flip."
+ },
+ {
+  "trial": 2,
+  "choice": "H",
+  "confidence": 0.9,
+  "evidence": "270 vnc_sensory neurons at ~150 Hz: leg gustatory (VNC) sensory neurons."
+ },
+ {
+  "trial": 3,
+  "choice": "H",
+  "confidence": 0.9,
+  "evidence": "270 vnc_sensory neurons at ~150 Hz: leg gustatory (VNC) sensory neurons."
+ },
+ {
+  "trial": 4,
+  "choice": "A",
+  "confidence": 0.3,
+  "evidence": "55 cb_sensory driven neurons with strong downstream spread; olfactory ORN group, A vs B guessed from smaller set size."
+ },
+ {
+  "trial": 5,
+  "choice": "C",
+  "confidence": 0.3,
+  "evidence": "Same 82-neuron set, 74 cb_sensory at ~150 Hz, little downstream spread; olfactory ORN group; A/B/C identity a guess (larger set taken as DA1)."
+ },
+ {
+  "trial": 6,
+  "choice": "D",
+  "confidence": 0.6,
+  "evidence": "204 cb_sensory neurons at ~150 Hz plus central spread; matches size of Johnston organ E-zone population."
+ },
+ {
+  "trial": 7,
+  "choice": "C",
+  "confidence": 0.3,
+  "evidence": "Same 82-neuron set, 74 cb_sensory at ~150 Hz, little downstream spread; olfactory ORN group; A/B/C identity a guess (larger set taken as DA1)."
+ },
+ {
+  "trial": 8,
+  "choice": "A",
+  "confidence": 0.3,
+  "evidence": "55 cb_sensory driven neurons with strong downstream spread; olfactory ORN group, A vs B guessed from smaller set size."
+ },
+ {
+  "trial": 9,
+  "choice": "D",
+  "confidence": 0.6,
+  "evidence": "204 cb_sensory neurons at ~150 Hz plus central spread; matches size of Johnston organ E-zone population."
+ },
+ {
+  "trial": 10,
+  "choice": "G",
+  "confidence": 0.6,
+  "evidence": "Only trials with optic-lobe activity (ol_intrinsic, visual_centrifugal) and ~100 descending neurons driven, consistent with LPLC2 to giant-fibre pathway."
+ },
+ {
+  "trial": 11,
+  "choice": "E",
+  "confidence": 0.35,
+  "evidence": "Descending-driven VNC response with only 2 clamped descending neurons (pair), smaller spread; E vs F is a coin flip."
+ },
+ {
+  "trial": 12,
+  "choice": "F",
+  "confidence": 0.35,
+  "evidence": "Descending-neuron-driven VNC response with broad spread (3 near-identical trials); E vs F is a coin flip."
+ },
+ {
+  "trial": 13,
+  "choice": "C",
+  "confidence": 0.3,
+  "evidence": "Same 82-neuron set, 74 cb_sensory at ~150 Hz, little downstream spread; olfactory ORN group; A/B/C identity a guess (larger set taken as DA1)."
+ },
+ {
+  "trial": 14,
+  "choice": "F",
+  "confidence": 0.35,
+  "evidence": "Descending-neuron-driven VNC response with broad spread (3 near-identical trials); E vs F is a coin flip."
+ },
+ {
+  "trial": 15,
+  "choice": "G",
+  "confidence": 0.6,
+  "evidence": "Only trials with optic-lobe activity (ol_intrinsic, visual_centrifugal) and ~100 descending neurons driven, consistent with LPLC2 to giant-fibre pathway."
+ }
+]

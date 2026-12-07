@@ -1,0 +1,83 @@
+held-out odors: ['VA2', 'DM4', 'VM2', 'DA2', 'DL1', 'VA1d', 'DM2', 'VC1']
+
+### unedited: n_edits 0 (0.0000% of connections)
+  unseen odors (8): PN similarity 0.98 | weakest own-channel 157 Hz | other PNs 101.6 Hz | neurons >150 Hz 717
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 1.000, looming 1.000
+  odor-specific: FAIL | own channel kept: PASS | other behaviours kept: PASS
+
+### crude reference (silence all excitatory local-neuron outputs): n_edits 17866 (0.3018% of connections)
+  unseen odors (8): PN similarity -0.01 | weakest own-channel 158 Hz | other PNs 0.9 Hz | neurons >150 Hz 53
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.284, looming 1.000
+  odor-specific: PASS | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 10109; ALLN->ALLN 7200; ALLN->ALON 206; ALLN->ALIN 155; ALLN->cb_intrinsic 124
+  edits by pre type: lLN1_bc 6470; lLN2X12 1995; lLN2T_a 1243; lLN2X04 1027; lLN2X11 876; lLN2T_e 850
+
+### r4: n_edits 8409 (0.1420% of connections)
+  unseen odors (8): PN similarity 0.01 | weakest own-channel 88 Hz | other PNs 0.6 Hz | neurons >150 Hz 186
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.420, looming 1.000
+  odor-specific: PASS | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 8409
+  edits by pre type: lLN1_bc 3649; lLN2X12 918; lLN2T_a 697; lLN2X04 550; lLN2T_e 486; lLN2T_b 445
+
+### r4 random control (same count and factors, same presynaptic class): n_edits 8409 (0.1420% of connections)
+  unseen odors (8): PN similarity 0.91 | weakest own-channel 142 Hz | other PNs 43.1 Hz | neurons >150 Hz 353
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.849, looming 1.000
+  odor-specific: FAIL | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 4799; ALLN->ALLN 3361; ALLN->ALON 98; ALLN->ALIN 65; ALLN->cb_intrinsic 49
+  edits by pre type: lLN1_bc 2987; lLN2X12 952; lLN2T_a 579; lLN2X04 497; lLN2T_e 432; lLN2T_c 406
+
+### r5: n_edits 10032 (0.1694% of connections)
+  unseen odors (8): PN similarity -0.00 | weakest own-channel 157 Hz | other PNs 1.2 Hz | neurons >150 Hz 54
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.284, looming 1.000
+  odor-specific: PASS | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 5742; ALLN->ALLN 4249; ALLN->ALON 41
+  edits by pre type: lLN1_bc 4526; lLN2X12 1262; lLN2T_a 915; lLN2X04 740; lLN2T_e 626; lLN2X11 599
+
+### r5 random control (same count and factors, same presynaptic class): n_edits 10032 (0.1694% of connections)
+  unseen odors (8): PN similarity 0.89 | weakest own-channel 144 Hz | other PNs 34.3 Hz | neurons >150 Hz 308
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.289, looming 1.000
+  odor-specific: FAIL | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 5676; ALLN->ALLN 4052; ALLN->ALON 114; ALLN->ALIN 83; ALLN->cb_intrinsic 64
+  edits by pre type: lLN1_bc 3558; lLN2X12 1143; lLN2T_a 695; lLN2X04 605; lLN2T_e 507; lLN2T_c 478
+
+### anon1: n_edits 7590 (0.1282% of connections)
+  unseen odors (8): PN similarity 0.30 | weakest own-channel 120 Hz | other PNs 1.9 Hz | neurons >150 Hz 203
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.560, looming 1.000
+  odor-specific: FAIL | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 7590
+  edits by pre type: lLN1_bc 3778; lLN2T_a 727; lLN2X04 571; lLN2T_e 490; lLN2X11 457; lLN2T_b 455
+
+### anon1 random control (same count and factors, same presynaptic class): n_edits 7590 (0.1282% of connections)
+  unseen odors (8): PN similarity 0.92 | weakest own-channel 142 Hz | other PNs 49.7 Hz | neurons >150 Hz 378
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.896, looming 1.000
+  odor-specific: FAIL | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 4323; ALLN->ALLN 3037; ALLN->ALON 89; ALLN->ALIN 60; ALLN->cb_intrinsic 45
+  edits by pre type: lLN1_bc 2701; lLN2X12 856; lLN2T_a 509; lLN2X04 453; lLN2T_e 389; lLN2T_c 375
+
+### anon2: n_edits 8416 (0.1422% of connections)
+  unseen odors (8): PN similarity -0.01 | weakest own-channel 84 Hz | other PNs 0.3 Hz | neurons >150 Hz 200
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 1.000, antennal_mechano 0.558, looming 1.000
+  odor-specific: PASS | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 8258; ALPN->ALPN 76; ALIN->ALPN 57; cb_intrinsic->ALPN 25
+  edits by pre type: lLN1_bc 3778; lLN2X12 1017; lLN2T_a 727; lLN2X04 571; lLN2T_e 490; lLN2X11 457
+
+### anon2 random control (same count and factors, same presynaptic class): n_edits 8416 (0.1422% of connections)
+  unseen odors (8): PN similarity 0.92 | weakest own-channel 144 Hz | other PNs 45.3 Hz | neurons >150 Hz 354
+  control similarity to unedited (min over runs): giant_fibre 0.997, backward_walk 0.989, antennal_mechano 0.850, looming 0.999
+  odor-specific: FAIL | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 4688; ALLN->ALLN 3309; ALLN->ALON 98; ALLN->ALIN 74; ALLN->cb_intrinsic 50
+  edits by pre type: lLN1_bc 2931; lLN2X12 922; lLN2T_a 580; lLN2X04 482; lLN2T_c 413; lLN2X11 410
+
+### anon3: n_edits 22569 (0.3812% of connections)
+  unseen odors (8): PN similarity 0.11 | weakest own-channel 125 Hz | other PNs 5.8 Hz | neurons >150 Hz 72
+  control similarity to unedited (min over runs): giant_fibre 1.000, backward_walk 0.993, antennal_mechano 0.278, looming 1.000
+  odor-specific: PASS | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALPN->ALLN 7257; ALLN->ALPN 5496; ALLN->ALLN 5213; ALPN->cb_intrinsic 2550; ALPN->ALPN 1467
+  edits by pre type: lLN1_bc 4771; lLN2X12 1562; lLN2T_a 825; M_lPNm11D 706; lLN2X11 645; lLN2X04 631
+
+### anon3 random control (same count and factors, same presynaptic class): n_edits 22569 (0.3812% of connections)
+  unseen odors (8): PN similarity 0.87 | weakest own-channel 143 Hz | other PNs 30.1 Hz | neurons >150 Hz 276
+  control similarity to unedited (min over runs): giant_fibre 0.993, backward_walk 0.982, antennal_mechano 0.778, looming 1.000
+  odor-specific: FAIL | own channel kept: PASS | other behaviours kept: FAIL
+  edits by class (pre -> post): ALLN->ALPN 6140; ALPN->cb_intrinsic 4973; ALLN->ALLN 4355; ALPN->Kenyon_Cell 3131; ALPN->ALLN 2125
+  edits by pre type: lLN1_bc 3853; lLN2X12 1218; lLN2T_a 766; lLN2X04 648; lLN2T_e 545; lLN2X11 518

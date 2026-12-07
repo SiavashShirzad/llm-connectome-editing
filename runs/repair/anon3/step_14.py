@@ -1,0 +1,11 @@
+import sys; sys.path.insert(0,"/hdd1/NeuroPlastic/scripts")
+import harness_repair as H, pandas as pd, json, numpy as np
+n=pd.read_feather('neurons.feather').set_index('idx')
+e=pd.read_feather('edges.feather')
+mn=n.iloc[:,:4].min(axis=1); ctl=n[['baseline_giant_fibre_hz','baseline_backward_walk_hz']].max(axis=1)
+Hs=set(mn[(mn>150)&(ctl<=5)].index)
+m=e.pre.isin(Hs)&e.post.isin(Hs)&(e.w>0)
+d=e[m].copy(); d['w']=(d.w*0.05).round().astype(e.w.dtype)
+print(len(Hs),len(d))
+summ,rates=H.forward(d[['pre','post','w']]); print(summ)
+np.save('rates14.npy',np.asarray(rates)); d[['pre','post','w']].to_feather('delta14.feather')

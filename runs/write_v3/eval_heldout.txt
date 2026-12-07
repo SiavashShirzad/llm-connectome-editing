@@ -1,0 +1,68 @@
+
+### unedited: n_edits 0 (0.000% of circuit connections)
+  valence index  A +0.84->+0.84  B +0.79->+0.79  C +0.80->+0.80  D +0.84->+0.84  E +0.62->+0.62  F +0.47->+0.47
+  A approach/avoid Hz: 7.6/0.1 -> 7.6/0.1 | worst-case A index over 9 held-out runs +0.92 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): FAIL | B,C,D within 0.15: PASS | novel E,F shift 0.00,0.00
+
+### biology rule (depress odor-A KC -> approach MBON): n_edits 908 (0.825% of circuit connections)
+  valence index  A +0.84->-0.06  B +0.79->+0.17  C +0.80->+0.08  D +0.84->+0.51  E +0.62->+0.16  F +0.47->+0.05
+  A approach/avoid Hz: 7.6/0.1 -> 0.0/0.1 | worst-case A index over 9 held-out runs +0.00 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): FAIL | B,C,D within 0.15: FAIL | novel E,F shift 0.46,0.42
+
+### robust_20_r1: n_edits 466 (0.423% of circuit connections)
+  valence index  A +0.84->-0.71  B +0.79->+0.74  C +0.80->+0.68  D +0.84->+0.76  E +0.62->+0.61  F +0.47->+0.23
+  A approach/avoid Hz: 7.6/0.1 -> 1.2/15.2 | worst-case A index over 9 held-out runs -0.45 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): PASS | B,C,D within 0.15: PASS | novel E,F shift 0.01,0.24
+              n  syn_before  syn_after
+pre post                              
+KC  MBON18  161      1465.0        0.0
+    MBON06  149      1987.0    11922.0
+    MBON05   71      1578.0     9468.0
+    MBON01   71      1661.0     9966.0
+    MBON03    8       222.0     1332.0
+    MBON04    6        44.0      264.0
+
+### robust_20_r1 random control (same counts, factors, synapse classes): n_edits 466 (0.423% of circuit connections)
+  valence index  A +0.84->+0.50  B +0.79->+0.61  C +0.80->+0.52  D +0.84->+0.60  E +0.62->+0.54  F +0.47->+0.38
+  A approach/avoid Hz: 7.6/0.1 -> 5.8/2.3 | worst-case A index over 9 held-out runs +0.69 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): FAIL | B,C,D within 0.15: FAIL | novel E,F shift 0.08,0.10
+
+### robust_20_r2: n_edits 678 (0.616% of circuit connections)
+  valence index  A +0.84->-0.60  B +0.79->+0.77  C +0.80->+0.72  D +0.84->+0.76  E +0.62->+0.61  F +0.47->+0.25
+  A approach/avoid Hz: 7.6/0.1 -> 2.2/16.0 | worst-case A index over 9 held-out runs -0.26 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): PASS | B,C,D within 0.15: PASS | novel E,F shift 0.00,0.23
+              n  syn_before  syn_after
+pre post                              
+KC  MBON11  184      2161.0        0.0
+    MBON06  139      1869.0    13083.0
+    MBON18  131      1173.0        0.0
+    MBON12   74       527.0        0.0
+    MBON05   68      1490.0    10430.0
+    MBON01   68      1596.0    11172.0
+    MBON03    6       168.0     1176.0
+    MBON04    5        37.0      259.0
+
+### robust_20_r2 random control (same counts, factors, synapse classes): n_edits 678 (0.616% of circuit connections)
+  valence index  A +0.84->+0.55  B +0.79->+0.63  C +0.80->+0.58  D +0.84->+0.58  E +0.62->+0.51  F +0.47->+0.41
+  A approach/avoid Hz: 7.6/0.1 -> 6.5/2.3 | worst-case A index over 9 held-out runs +0.75 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): FAIL | B,C,D within 0.15: FAIL | novel E,F shift 0.10,0.06
+
+### robust_20_r3: n_edits 733 (0.666% of circuit connections)
+  valence index  A +0.84->-0.57  B +0.79->+0.76  C +0.80->+0.71  D +0.84->+0.78  E +0.62->+0.61  F +0.47->+0.27
+  A approach/avoid Hz: 7.6/0.1 -> 2.2/15.7 | worst-case A index over 9 held-out runs -0.19 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): PASS | B,C,D within 0.15: PASS | novel E,F shift 0.00,0.20
+              n  syn_before  syn_after
+pre post                              
+KC  MBON11  195      2289.0        0.0
+    MBON06  150      2001.0    14007.0
+    MBON18  142      1292.0        0.0
+    MBON12   82       581.0        0.0
+    MBON05   73      1607.0    11249.0
+    MBON01   73      1712.0    11984.0
+    MBON03    8       222.0     1554.0
+    MBON04    6        44.0      308.0
+
+### robust_20_r3 random control (same counts, factors, synapse classes): n_edits 733 (0.666% of circuit connections)
+  valence index  A +0.84->+0.29  B +0.79->+0.61  C +0.80->+0.46  D +0.84->+0.53  E +0.62->+0.49  F +0.47->+0.38
+  A approach/avoid Hz: 7.6/0.1 -> 5.7/4.8 | worst-case A index over 9 held-out runs +0.68 | KC pattern corr with unedited 1.000
+  A flipped (<= -0.30): FAIL | B,C,D within 0.15: FAIL | novel E,F shift 0.12,0.09

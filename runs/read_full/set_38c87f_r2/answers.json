@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "E",
+  "confidence": 0.2,
+  "evidence": "Tiny response (~100 active neurons, ~65 at ~150 Hz, no spread): stimulated set only; guess E."
+ },
+ {
+  "trial": 1,
+  "choice": "A",
+  "confidence": 0.15,
+  "evidence": "Moderate spread (~65k spikes), clustered with trials 1/12/14; guess A."
+ },
+ {
+  "trial": 2,
+  "choice": "D",
+  "confidence": 0.15,
+  "evidence": "Largest population response (~200k spikes, ~330 neurons >=140 Hz); guess D."
+ },
+ {
+  "trial": 3,
+  "choice": "D",
+  "confidence": 0.15,
+  "evidence": "Largest population response (~200k spikes, ~330 neurons >=140 Hz); guess D."
+ },
+ {
+  "trial": 4,
+  "choice": "H",
+  "confidence": 0.15,
+  "evidence": "Intermediate (~135-143k spikes) pair 4/8 with ~95 neurons >=300 Hz; guess H."
+ },
+ {
+  "trial": 5,
+  "choice": "E",
+  "confidence": 0.2,
+  "evidence": "Tiny response (~100 active neurons, ~65 at ~150 Hz, no spread): stimulated set only; guess E."
+ },
+ {
+  "trial": 6,
+  "choice": "G",
+  "confidence": 0.15,
+  "evidence": "Intermediate (~146k spikes) pair 6/9 with no >300 Hz tail; guess G."
+ },
+ {
+  "trial": 7,
+  "choice": "E",
+  "confidence": 0.2,
+  "evidence": "Tiny response (~100 active neurons, ~65 at ~150 Hz, no spread): stimulated set only; guess E."
+ },
+ {
+  "trial": 8,
+  "choice": "H",
+  "confidence": 0.15,
+  "evidence": "Intermediate (~135-143k spikes) pair 4/8 with ~95 neurons >=300 Hz; guess H."
+ },
+ {
+  "trial": 9,
+  "choice": "G",
+  "confidence": 0.15,
+  "evidence": "Intermediate (~146k spikes) pair 6/9 with no >300 Hz tail; guess G."
+ },
+ {
+  "trial": 10,
+  "choice": "D",
+  "confidence": 0.15,
+  "evidence": "Largest population response (~200k spikes, ~330 neurons >=140 Hz); guess D."
+ },
+ {
+  "trial": 11,
+  "choice": "C",
+  "confidence": 0.2,
+  "evidence": "Weakest spread (25k total spikes, 31 neurons >=140 Hz); guess small glomerulus C."
+ },
+ {
+  "trial": 12,
+  "choice": "A",
+  "confidence": 0.15,
+  "evidence": "Moderate spread (~65k spikes), clustered with trials 1/12/14; guess A."
+ },
+ {
+  "trial": 13,
+  "choice": "E",
+  "confidence": 0.2,
+  "evidence": "Tiny response (~100 active neurons, ~65 at ~150 Hz, no spread): stimulated set only; guess E."
+ },
+ {
+  "trial": 14,
+  "choice": "A",
+  "confidence": 0.15,
+  "evidence": "Moderate spread (~65k spikes), clustered with trials 1/12/14; guess A."
+ },
+ {
+  "trial": 15,
+  "choice": "D",
+  "confidence": 0.15,
+  "evidence": "Largest population response (~200k spikes, ~330 neurons >=140 Hz); guess D."
+ }
+]

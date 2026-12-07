@@ -1,0 +1,50 @@
+[
+ {
+  "trial": 0,
+  "choice": "G",
+  "confidence": 0.9,
+  "evidence": "189 visual_projection neurons at >=100 Hz, 153 at >=140 Hz"
+ },
+ {
+  "trial": 1,
+  "choice": "D",
+  "confidence": 0.8,
+  "evidence": "same 131 input-less cb_sensory neurons driven at ~150 Hz in trials 1,4,7 with ol_intrinsic recruitment; set size fits Johnston organ E zone"
+ },
+ {
+  "trial": 2,
+  "choice": "F",
+  "confidence": 0.45,
+  "evidence": "4 descending neurons at ~155 Hz, no sensory neurons driven; size 4 fits moonwalker set; guess between E/F"
+ },
+ {
+  "trial": 3,
+  "choice": "E",
+  "confidence": 0.5,
+  "evidence": "exactly 2 high-in-degree descending neurons at ~145 Hz (giant fibre pair-like), distinct from the 4-neuron set"
+ },
+ {
+  "trial": 4,
+  "choice": "D",
+  "confidence": 0.8,
+  "evidence": "same 131 input-less cb_sensory neurons driven at ~150 Hz in trials 1,4,7 with ol_intrinsic recruitment; set size fits Johnston organ E zone"
+ },
+ {
+  "trial": 5,
+  "choice": "A",
+  "confidence": 0.35,
+  "evidence": "55 input-less cb_sensory neurons driven; olfactory glomerulus but identity among A/B/C not determinable"
+ },
+ {
+  "trial": 6,
+  "choice": "F",
+  "confidence": 0.45,
+  "evidence": "4 descending neurons at ~155 Hz, no sensory neurons driven; size 4 fits moonwalker set; guess between E/F"
+ },
+ {
+  "trial": 7,
+  "choice": "D",
+  "confidence": 0.8,
+  "evidence": "same 131 input-less cb_sensory neurons driven at ~150 Hz in trials 1,4,7 with ol_intrinsic recruitment; set size fits Johnston organ E zone"
+ }
+]

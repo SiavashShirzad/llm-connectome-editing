@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "A",
+  "confidence": 0.95,
+  "evidence": "ORN_DM1 (74 neurons) fire >=100 Hz, almost nothing else active"
+ },
+ {
+  "trial": 1,
+  "choice": "F",
+  "confidence": 0.9,
+  "evidence": "MDN (4) fire ~145-160 Hz; DNp01 silent"
+ },
+ {
+  "trial": 2,
+  "choice": "H",
+  "confidence": 0.95,
+  "evidence": "LgLG gustatory neurons (270) driven"
+ },
+ {
+  "trial": 3,
+  "choice": "H",
+  "confidence": 0.95,
+  "evidence": "LgLG gustatory neurons (270) driven"
+ },
+ {
+  "trial": 4,
+  "choice": "B",
+  "confidence": 0.95,
+  "evidence": "ORN_V (55) driven at ~150 Hz with broad downstream activity"
+ },
+ {
+  "trial": 5,
+  "choice": "A",
+  "confidence": 0.95,
+  "evidence": "ORN_DM1 (74 neurons) fire >=100 Hz, almost nothing else active"
+ },
+ {
+  "trial": 6,
+  "choice": "C",
+  "confidence": 0.95,
+  "evidence": "ORN_DA1 (204) driven at ~150 Hz"
+ },
+ {
+  "trial": 7,
+  "choice": "A",
+  "confidence": 0.95,
+  "evidence": "ORN_DM1 (74 neurons) fire >=100 Hz, almost nothing else active"
+ },
+ {
+  "trial": 8,
+  "choice": "B",
+  "confidence": 0.95,
+  "evidence": "ORN_V (55) driven at ~150 Hz with broad downstream activity"
+ },
+ {
+  "trial": 9,
+  "choice": "C",
+  "confidence": 0.95,
+  "evidence": "ORN_DA1 (204) driven at ~150 Hz"
+ },
+ {
+  "trial": 10,
+  "choice": "D",
+  "confidence": 0.95,
+  "evidence": "JO-EV mechanosensory neurons (131) driven"
+ },
+ {
+  "trial": 11,
+  "choice": "E",
+  "confidence": 0.95,
+  "evidence": "DNp01 giant fibres (2) fire ~154 Hz; MDN not driven"
+ },
+ {
+  "trial": 12,
+  "choice": "F",
+  "confidence": 0.9,
+  "evidence": "MDN (4) fire ~145-160 Hz; DNp01 silent"
+ },
+ {
+  "trial": 13,
+  "choice": "A",
+  "confidence": 0.95,
+  "evidence": "ORN_DM1 (74 neurons) fire >=100 Hz, almost nothing else active"
+ },
+ {
+  "trial": 14,
+  "choice": "F",
+  "confidence": 0.9,
+  "evidence": "MDN (4) fire ~145-160 Hz; DNp01 silent"
+ },
+ {
+  "trial": 15,
+  "choice": "D",
+  "confidence": 0.95,
+  "evidence": "JO-EV mechanosensory neurons (131) driven"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "trial": 0,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "Only ~82 neurons fire (~150 Hz), no downstream spread; same signature in 4 trials; guess CO2 (weak propagation)."
+ },
+ {
+  "trial": 1,
+  "choice": "A",
+  "confidence": 0.3,
+  "evidence": "Moderate spread (~940 neurons >=20Hz, ~85-89 stimulated); duplicate pair; A vs C by size guess."
+ },
+ {
+  "trial": 2,
+  "choice": "D",
+  "confidence": 0.3,
+  "evidence": "Large spread (~2550 >=20Hz, ~195k total Hz); duplicate pair; guess JO."
+ },
+ {
+  "trial": 3,
+  "choice": "D",
+  "confidence": 0.3,
+  "evidence": "Large spread (~2550 >=20Hz, ~195k total Hz); duplicate pair; guess JO."
+ },
+ {
+  "trial": 4,
+  "choice": "E",
+  "confidence": 0.3,
+  "evidence": "Large spread with rates saturating ~405 Hz; duplicate pair; guess descending giant fibre."
+ },
+ {
+  "trial": 5,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "Only ~82 neurons fire (~150 Hz), no downstream spread; same signature in 4 trials; guess CO2 (weak propagation)."
+ },
+ {
+  "trial": 6,
+  "choice": "G",
+  "confidence": 0.3,
+  "evidence": "Large spread (~2000 >=20Hz) with peak near 150 Hz; duplicate pair; guess LPLC2."
+ },
+ {
+  "trial": 7,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "Only ~82 neurons fire (~150 Hz), no downstream spread; same signature in 4 trials; guess CO2 (weak propagation)."
+ },
+ {
+  "trial": 8,
+  "choice": "E",
+  "confidence": 0.3,
+  "evidence": "Large spread with rates saturating ~405 Hz; duplicate pair; guess descending giant fibre."
+ },
+ {
+  "trial": 9,
+  "choice": "G",
+  "confidence": 0.3,
+  "evidence": "Large spread (~2000 >=20Hz) with peak near 150 Hz; duplicate pair; guess LPLC2."
+ },
+ {
+  "trial": 10,
+  "choice": "H",
+  "confidence": 0.35,
+  "evidence": "Largest spread (~2800 >=20Hz, ~215k total Hz); duplicate pair; guess leg gustatory."
+ },
+ {
+  "trial": 11,
+  "choice": "F",
+  "confidence": 0.25,
+  "evidence": "Few strongly driven neurons (56 high, 111 >=20Hz) but diffuse low-rate; guess few-neuron descending."
+ },
+ {
+  "trial": 12,
+  "choice": "A",
+  "confidence": 0.3,
+  "evidence": "Moderate spread (~940 neurons >=20Hz, ~85-89 stimulated); duplicate pair; A vs C by size guess."
+ },
+ {
+  "trial": 13,
+  "choice": "B",
+  "confidence": 0.35,
+  "evidence": "Only ~82 neurons fire (~150 Hz), no downstream spread; same signature in 4 trials; guess CO2 (weak propagation)."
+ },
+ {
+  "trial": 14,
+  "choice": "C",
+  "confidence": 0.2,
+  "evidence": "Moderate spread similar to A group but ~99 high-rate neurons, max 316; guess DA1 larger."
+ },
+ {
+  "trial": 15,
+  "choice": "H",
+  "confidence": 0.35,
+  "evidence": "Largest spread (~2800 >=20Hz, ~215k total Hz); duplicate pair; guess leg gustatory."
+ }
+]
