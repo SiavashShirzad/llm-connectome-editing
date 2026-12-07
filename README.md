@@ -1,5 +1,9 @@
 # AI agents can edit a simulated biological brain connectome
 
+![An AI agent edits the mushroom-body circuit of a simulated fly brain, one test simulation at a time](docs/brain_edit.gif)
+
+*One AI agent changing how a simulated fly brain responds to a smell. Each step is an edit the agent chose after seeing the result of the previous test simulation; no training is used. Scores are re-simulated for every candidate edit (`scripts/make_gif.py`).*
+
 Code and results for the manuscript in `paper/manuscript.pdf`.
 
 We built a spiking simulation from the male *Drosophila* CNS connectome (v1.0) and asked
@@ -17,7 +21,7 @@ fault, and (3) make one odor aversive, by changing connection weights directly.
   - `score_reading.py`, `eval_edit.py`, `eval_repair.py` – held-out evaluation
   - `spsa_baseline.py`, `delta_rule_baseline.py` – conventional baselines
   - `repair_analysis.py` – mechanism, dose-response and control analyses
-  - `make_tables.py`, `make_tex_tables.py`, `make_figures.py`, `make_fig5.py` – tables and figures
+  - `make_tables.py`, `make_tex_tables.py`, `make_figures.py`, `make_fig5.py`, `make_gif.py` – tables, figures and the animation
   - `exploration/` – one-off scripts used while setting up the model
 - `runs/` – one folder per agent: task text (`TASK.md`), the scripts the agent wrote
   (`step_*.py`), its submitted edit (`edit.feather`) or answers, and the evaluation outputs.
